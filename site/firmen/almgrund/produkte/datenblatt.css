@@ -136,3 +136,10 @@ h2 span{font-family:var(--f-text);font-size:8.6pt;font-weight:600;color:var(--br
   .db-nav{display:none}
   .blatt{margin:0;box-shadow:none;page-break-after:avoid;break-after:avoid;page-break-inside:avoid;break-inside:avoid}
 }
+
+/* ---------- Fotos (KI-generiert) ---------- */
+.held__bild::before{display:none}
+.held__bild img.foto{object-fit:cover;border-radius:4mm;box-shadow:0 0 0 .35mm var(--leinen),0 1.5mm 4mm rgba(46,33,24,.2)}
+.held__verp{position:absolute;left:-3mm;bottom:-3mm;width:25mm;margin:0;padding:1.2mm 1.2mm .8mm;background:var(--papier);border:.35mm solid var(--leinen);border-radius:2.5mm;box-shadow:0 1mm 3mm rgba(46,33,24,.2);text-align:center}
+.held__verp img{display:block;width:100%;height:auto;object-fit:contain}
+.held__verp figcaption{font-size:6.5pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--braun-weich);line-height:1.2}
