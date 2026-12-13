@@ -1,6 +1,6 @@
 # Gesamtkonzept „Z'sammkommen“ (verbindlich, mit Le abgestimmt)
 
-Schulprojekt Berufsschule (LBS), Fach VFW, Partnerarbeit „Veranstaltungsplanung“. Verfasser: **Tobias Konrad und Gabriel Keinbacher**. Alles fiktiv, aber real umsetzbar. Sprache: Deutsch (Österreich).
+Schulprojekt Berufsschule (LBS), Fach VFW, Partnerarbeit „Veranstaltungsplanung“. Verfasser: **Tobias Konrad und Gabriel Kainbacher**. Alles fiktiv, aber real umsetzbar. Sprache: Deutsch (Österreich).
 
 ## Kern
 - **Event:** „Z'sammkommen“ – Slogan „4 Höfe. 20 Schätze. 1 Tisch.“ Genuss-Messe eines Lebensmittel-Einzelhändlers mit 4 regionalen steirischen Produzenten, Anlass Allerheiligen.

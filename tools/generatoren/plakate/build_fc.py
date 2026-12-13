@@ -103,7 +103,7 @@ st=css('''
 ''')
 def kopf(titel,unter,n):
     return f'''<header class="abs kopf"><img src="../../assets/brand/signet.svg" alt=""><div><h1>{titel}</h1><p>{unter}</p></div><div class="s">Seite {n} von 4<small>Z’sammkommen · Flipchart 68 × 99 cm</small></div></header>'''
-def fuss(n): return f'<p class="abs fuss"><span>Z’sammkommen · Vorlage handschriftliches Plakat · Tobias Konrad und Gabriel Keinbacher</span><span>{n} / 4</span></p>'
+def fuss(n): return f'<p class="abs fuss"><span>Z’sammkommen · Vorlage handschriftliches Plakat · Tobias Konrad und Gabriel Kainbacher</span><span>{n} / 4</span></p>'
 html=f'''<!DOCTYPE html>
 <html lang="de-AT">
 <head>

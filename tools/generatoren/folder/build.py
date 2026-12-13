@@ -82,7 +82,7 @@ def p_rueck():
     </div>
     <figure class="qr">{qr}<figcaption>Programm und Vorbestellung<br><b>zsammkommen.example</b></figcaption></figure>
   </div>
-  <p class="veranstalter"><b>Veranstalter:</b> Ihr Lebensmittel-Einzelhändler mit Backhof Kornblum, Kernhof Sulmtal, Obsthof Apfelleiten und Almgrund. Eintritt frei. Sturm und Most ab 16 Jahren.<br>Schulprojekt (LBS, VFW) von Tobias Konrad und Gabriel Keinbacher – alle Firmen sind frei erfunden.</p>
+  <p class="veranstalter"><b>Veranstalter:</b> Ihr Lebensmittel-Einzelhändler mit Backhof Kornblum, Kernhof Sulmtal, Obsthof Apfelleiten und Almgrund. Eintritt frei. Sturm und Most ab 16 Jahren.<br>Schulprojekt (LBS, VFW) von Tobias Konrad und Gabriel Kainbacher – alle Firmen sind frei erfunden.</p>
 </section>'''
 
 def p_einladung():
