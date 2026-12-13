@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z’sammkommen – Programmplakat A3</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<link rel="stylesheet" href="plakate.css">
+<style>
+
+  .blatt{background:var(--papier)}
+  .logo-kurz{left:calc(22*var(--u));top:calc(18*var(--u));width:calc(84*var(--u));height:calc(27.1*var(--u))}
+  h1{right:calc(22*var(--u));top:calc(13*var(--u));text-align:right;font-family:var(--f-display);font-weight:700;font-size:calc(30*var(--u));line-height:1;letter-spacing:-.015em}
+  .tag{right:calc(22*var(--u));top:calc(47*var(--u));text-align:right;font-family:var(--f-hand);font-weight:600;font-size:calc(11*var(--u));line-height:1;color:var(--holzbraun)}
+  .strich{left:calc(22*var(--u));right:calc(22*var(--u));top:calc(66*var(--u));height:calc(.8*var(--u));background:var(--braun)}
+  .zeit{left:0;right:0;top:calc(78*var(--u))}
+  .zeit:before{content:"";position:absolute;left:calc(93.3*var(--u));top:calc(10*var(--u));bottom:calc(14*var(--u));width:calc(1.4*var(--u));background:var(--leinen)}
+  .zeile{position:relative;height:calc(33*var(--u))}
+  .zeile.kurz{height:calc(26*var(--u))}
+  .uhr{position:absolute;left:calc(22*var(--u));width:calc(54*var(--u));top:calc(2.6*var(--u));text-align:right;font-family:var(--f-display);font-weight:700;font-size:calc(17*var(--u));line-height:1;letter-spacing:-.01em}
+  .uhr small{display:block;font-family:var(--f-text);font-weight:600;font-size:calc(5.6*var(--u));letter-spacing:.02em;color:var(--braun-weich);margin-top:calc(1.2*var(--u))}
+  .punkt{position:absolute;left:calc(83*var(--u));top:0;width:calc(22*var(--u));height:calc(22*var(--u));border-radius:50%;border:calc(1.2*var(--u)) solid var(--papier);box-sizing:content-box!important;margin:calc(-1.2*var(--u)) 0 0 calc(-1.2*var(--u))}
+  .punkt svg{width:100%;height:100%}
+  .was{position:absolute;left:calc(115*var(--u));right:calc(20*var(--u));top:calc(.6*var(--u))}
+  .was h2{font-family:var(--f-display);font-weight:700;font-size:calc(12.6*var(--u));line-height:1.05;letter-spacing:-.01em}
+  .was p{font-size:calc(6.2*var(--u));line-height:1.25;margin-top:calc(1.6*var(--u))!important}
+  .was em{display:block;font-style:normal;font-weight:700;font-size:calc(4.6*var(--u));letter-spacing:.12em;text-transform:uppercase;margin-top:calc(1.6*var(--u))}
+  .immer{left:calc(22*var(--u));right:calc(22*var(--u));top:calc(308*var(--u));height:calc(43*var(--u));background:var(--creme);border-radius:calc(4*var(--u));padding:calc(6.5*var(--u)) calc(9*var(--u)) 0;display:flex;gap:calc(9*var(--u))}
+  .immer h3{flex:0 0 calc(62*var(--u));white-space:nowrap;font-family:var(--f-hand);font-weight:700;font-size:calc(12.5*var(--u));line-height:.98;color:var(--holzbraun);padding-top:calc(2*var(--u))}
+  .immer ul{list-style:none;flex:1;display:grid;grid-template-columns:1.12fr 1fr;column-gap:calc(6*var(--u));row-gap:calc(3.4*var(--u))}
+  .immer li{font-size:calc(5*var(--u));line-height:1.2;white-space:nowrap}
+  .immer li b{display:block;font-family:var(--f-display);font-weight:700;font-size:calc(6.6*var(--u))}
+  .pass{left:0;right:0;top:calc(360*var(--u));bottom:0;background:var(--braun);color:var(--creme)}
+  .stempel{left:calc(22*var(--u));top:calc(11.5*var(--u));display:flex;gap:calc(4*var(--u))}
+  .stempel span{display:block;width:calc(25*var(--u));height:calc(25*var(--u));border-radius:50%;border:calc(.9*var(--u)) dashed #cbbfa9;padding:calc(2.2*var(--u))}
+  .stempel span i{display:block;width:100%;height:100%;border-radius:50%}
+  .stempel svg{width:100%;height:100%}
+  .stempeltext{left:calc(22*var(--u));width:calc(112*var(--u));top:calc(39.5*var(--u));text-align:center;font-size:calc(4.2*var(--u));letter-spacing:.1em;text-transform:uppercase;color:#cbbfa9}
+  .passname{left:calc(142*var(--u));top:calc(9.5*var(--u));font-family:var(--f-display);font-weight:700;font-size:calc(16.5*var(--u));line-height:1;color:#E6B455;letter-spacing:-.01em}
+  .passtext{left:calc(142*var(--u));right:calc(18*var(--u));top:calc(29.5*var(--u));font-weight:600;font-size:calc(5.7*var(--u));line-height:1.28}
+  .passhand{left:calc(142*var(--u));top:calc(46.5*var(--u));font-family:var(--f-hand);font-weight:600;font-size:calc(9*var(--u));line-height:1;color:#E9DFCB}
+
+</style>
+</head>
+<body>
+<!-- Programmplakat A3 hoch für den Eingang (297 × 420 mm). Drucken: A3, Hochformat, Ränder „keine“, Hintergrundgrafiken an. -->
+<main class="blatt">
+  <div class="abs logo-kurz"><img src="../../assets/brand/logo.svg" alt="Z’sammkommen"></div>
+  <h1 class="abs nw">Programm</h1>
+  <p class="abs tag nw">Samstag, 23. Oktober 2027 · Seifenfabrik Graz</p>
+  <div class="abs strich"></div>
+
+  <div class="abs zeit">
+    <div class="zeile"><p class="uhr">10:00</p><span class="punkt" style="background:var(--braun)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><path d="M-13 19V-19H13V19M-19 19H19" fill="none" stroke="#FBF7EE" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="1" r="2.6" fill="#FBF7EE"/></svg></span><div class="was"><h2>Einlass und Begrüßung</h2><p>Der Händler begrüßt Sie und stellt die 4 Höfe vor.</p><em style="color:var(--braun-weich)">Eingang</em></div></div>
+    <div class="zeile"><p class="uhr">10:30<small>bis 17:00</small></p><span class="punkt" style="background:var(--braun-weich)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><g fill="none" stroke="#FBF7EE" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 -19V19M-15 -19V-9Q-15 -3 -9 -3Q-3 -3 -3 -9V-19"/><path d="M9 19V-19C17 -14 17 -1 9 3"/></g></svg></span><div class="was"><h2>Verkosten und kaufen</h2><p>Durchgehend an allen vier Ständen und an der Tafel.</p><em style="color:var(--braun-weich)">Alle Höfe</em></div></div>
+    <div class="zeile"><p class="uhr">11:00</p><span class="punkt" style="background:var(--weizengold)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><ellipse cx="-14" cy="-4" rx="9.5" ry="6" fill="#FBF7EE" stroke="#C8922E" stroke-width="2.2" transform="rotate(40 -14 -4)"/><ellipse cx="-3" cy="-4" rx="9.5" ry="6" fill="#FBF7EE" stroke="#C8922E" stroke-width="2.2" transform="rotate(40 -3 -4)"/><ellipse cx="8" cy="-4" rx="9.5" ry="6" fill="#FBF7EE" stroke="#C8922E" stroke-width="2.2" transform="rotate(40 8 -4)"/><ellipse cx="-8" cy="4" rx="9.5" ry="6" fill="#FBF7EE" stroke="#C8922E" stroke-width="2.2" transform="rotate(-40 -8 4)"/><ellipse cx="3" cy="4" rx="9.5" ry="6" fill="#FBF7EE" stroke="#C8922E" stroke-width="2.2" transform="rotate(-40 3 4)"/><ellipse cx="14" cy="4" rx="9.5" ry="6" fill="#FBF7EE" stroke="#C8922E" stroke-width="2.2" transform="rotate(-40 14 4)"/></svg></span><div class="was"><h2>Schau-Flechten</h2><p>Der Bäcker flicht live einen Striezel – flechten Sie mit!</p><em style="color:#8a5a12">Backhof Kornblum</em></div></div>
+    <div class="zeile"><p class="uhr">13:00</p><span class="punkt" style="background:var(--kernoelgruen)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><g transform="scale(.82) translate(0,2)"><path d="M0 -27C-14 -9 -19 2 -19 9A19 19 0 0 0 19 9C19 2 14 -9 0 -27Z" fill="#FBF7EE"/></g></svg></span><div class="was"><h2>Kernöl-Verkostung</h2><p>Echtes Kernöl erkennen – auf Vanilleeis, Brot und Salat.</p><em style="color:var(--kernoelgruen)">Kernhof Sulmtal</em></div></div>
+    <div class="zeile"><p class="uhr">15:00</p><span class="punkt" style="background:linear-gradient(90deg,var(--holzbraun) 50%,var(--apfelrot) 50%)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><g transform="translate(-9,2) scale(.62)"><path d="M-24 14V-4L10 -22L24 -6V14Z" fill="#FBF7EE"/><circle cx="-8" cy="4" r="4.5" fill="#6B4428"/><circle cx="9" cy="6" r="3.2" fill="#6B4428"/><circle cx="3" cy="-7" r="2.6" fill="#6B4428"/></g><g transform="translate(13,0) scale(.5)"><path d="M0 -13C-7 -19 -20 -15 -20 0C-20 14 -11 25 -4 25C-2 25 -1 24 0 24C1 24 2 25 4 25C11 25 20 14 20 0C20 -15 7 -19 0 -13Z" fill="#FBF7EE"/><path d="M1 -14C1 -20 5 -26 9 -28" stroke="#FBF7EE" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M7 -22C11 -30 18 -30 21 -29C20 -23 14 -19 7 -22Z" fill="#FBF7EE"/></g></svg></span><div class="was"><h2>Käse &amp; Most</h2><p>Was zusammenpasst – zum Kosten und Nachmachen.</p><em style="color:var(--holzbraun)">Almgrund + Obsthof Apfelleiten</em></div></div>
+    <div class="zeile"><p class="uhr">16:30</p><span class="punkt" style="background:var(--braun)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><path d="M0 -21L6.2 -6.6L21 -6.5L9.5 3.4L13 19L0 10.5L-13 19L-9.5 3.4L-21 -6.5L-6.2 -6.6Z" fill="#FBF7EE"/></svg></span><div class="was"><h2>Verlosung</h2><p>3 Jausenpakete unter allen vollen Genuss-Pässen.</p><em style="color:var(--braun-weich)">Aktionsfläche</em></div></div>
+    <div class="zeile kurz"><p class="uhr">17:00</p><span class="punkt" style="background:var(--braun-weich)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><path d="M-19 0L0 -18L19 0M-13 -4V17H13V-4" fill="none" stroke="#FBF7EE" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 17V6H4V17" fill="none" stroke="#FBF7EE" stroke-width="3" stroke-linejoin="round"/></svg></span><div class="was"><h2>Ende</h2><p>Danke fürs Z’sammkommen!</p></div></div>
+  </div>
+
+  <div class="abs immer">
+    <h3>Den ganzen Tag<br>für Sie da</h3>
+    <ul>
+      <li><b>Willkommens-Kostprobe</b>Striezel mit Butter am Eingang</li>
+      <li><b>Jausenecke</b>Jausenbrettl, Suppe, Maroni, Most</li>
+      <li><b>Kinderecke</b>Mini-Striezel flechten</li>
+      <li><b>Fotopunkt</b>an der Tafel · #zsammkommen</li>
+    </ul>
+  </div>
+
+  <div class="abs pass">
+    <p class="abs stempel"><span><i style="background:var(--weizengold)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><g transform="scale(.7)"><path d="M0 17q-12 -3 -11 -15q10 3 11 15Z M0 17q12 -3 11 -15q-10 3 -11 15Z" fill="#FBF7EE"/><path d="M0 5q-12 -3 -11 -15q10 3 11 15Z M0 5q12 -3 11 -15q-10 3 -11 15Z" fill="#FBF7EE"/><path d="M0 -7q-12 -3 -11 -15q10 3 11 15Z M0 -7q12 -3 11 -15q-10 3 -11 15Z" fill="#FBF7EE"/><path d="M0 -7C-6 -14 -5 -23 0 -30C5 -23 6 -14 0 -7Z" fill="#FBF7EE"/><path d="M0 30V10" stroke="#FBF7EE" stroke-width="3" stroke-linecap="round"/></g></svg></i></span><span><i style="background:#4E6B45"><svg viewBox="-30 -30 60 60" aria-hidden="true"><g transform="scale(.7) translate(0,2)"><path d="M0 -27C-14 -9 -19 2 -19 9A19 19 0 0 0 19 9C19 2 14 -9 0 -27Z" fill="#FBF7EE"/></g></svg></i></span><span><i style="background:var(--apfelrot)"><svg viewBox="-30 -30 60 60" aria-hidden="true"><g transform="scale(.7)"><path d="M0 -13C-7 -19 -20 -15 -20 0C-20 14 -11 25 -4 25C-2 25 -1 24 0 24C1 24 2 25 4 25C11 25 20 14 20 0C20 -15 7 -19 0 -13Z" fill="#FBF7EE"/><path d="M1 -14C1 -20 5 -26 9 -28" stroke="#FBF7EE" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M7 -22C11 -30 18 -30 21 -29C20 -23 14 -19 7 -22Z" fill="#FBF7EE"/></g></svg></i></span><span><i style="background:#8A5A2E"><svg viewBox="-30 -30 60 60" aria-hidden="true"><g transform="scale(.7)"><path d="M-24 14V-4L10 -22L24 -6V14Z" fill="#FBF7EE"/><circle cx="-8" cy="4" r="4.5" fill="#8A5A2E"/><circle cx="9" cy="6" r="3.2" fill="#8A5A2E"/><circle cx="3" cy="-7" r="2.6" fill="#8A5A2E"/></g></svg></i></span></p>
+    <p class="abs stempeltext nw">4 Höfe · 4 Stempel</p>
+    <p class="abs passname nw">Ihr Genuss-Pass</p>
+    <p class="abs passtext">An jedem Stand kosten und Stempel holen.<br>Ein voller Pass ist Ihr Los für die Verlosung um 16:30 Uhr.</p>
+    <p class="abs passhand nw">Den Pass gibt’s gleich hier am Eingang.</p>
+  </div>
+</main>
+</body>
+</html>

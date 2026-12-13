@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almgrund – Verpackungen &amp; Etiketten (Übersicht)</title>
+<link rel="stylesheet" href="../../../assets/fonts.css">
+<link rel="stylesheet" href="../../../assets/brand.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--creme);color:var(--braun);font-family:var(--f-text);line-height:1.45}
+  main{max-width:1500px;margin:0 auto;padding:40px 32px 64px}
+  header{display:flex;align-items:center;gap:28px;margin-bottom:8px}
+  header img{width:150px;height:auto}
+  h1{font-family:var(--f-display);font-weight:600;font-size:38px;margin:0;line-height:1.1}
+  .claim{font-family:var(--f-hand);font-size:26px;color:var(--holzbraun);margin:2px 0 0}
+  h2{font-family:var(--f-display);font-weight:600;font-size:24px;margin:44px 0 16px;padding-bottom:8px;border-bottom:2px solid #E3B23C}
+  .reihe{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .karte{background:var(--papier);border:1px solid var(--leinen);border-radius:10px;padding:10px 10px 16px;text-align:center}
+  .karte img{display:block;width:100%;height:auto}
+  .karte h3{font-family:var(--f-display);font-weight:600;font-size:19px;margin:6px 0 2px}
+  .karte p{margin:0;font-size:14px;color:var(--braun-weich)}
+  .karte .preis{font-family:var(--f-display);font-weight:600;font-size:17px;color:var(--braun);margin-top:6px}
+  .etiketten{display:grid;grid-template-columns:1fr;gap:20px}
+  .etiketten figure{margin:0}
+  .etiketten img{display:block;width:100%;height:auto;box-shadow:0 2px 10px rgba(46,33,24,.12)}
+  figcaption{font-size:14px;color:var(--braun-weich);margin-top:6px}
+  .siegel{display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start}
+  .siegel figure{margin:0;width:190px;text-align:center}
+  .siegel img{width:170px;height:170px}
+  .hinweis{font-size:13px;color:var(--braun-weich);margin-top:36px}
+  @media (max-width:1000px){.reihe{grid-template-columns:repeat(2,1fr)}}
+  @media print{body{background:#fff}.karte{break-inside:avoid}.etiketten figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="../logo.svg" alt="Almgrund Hofkäserei &amp; Selcherei">
+    <div>
+      <h1>Verpackungen &amp; Etiketten</h1>
+      <p class="claim">Gereift auf der Alm. Geselcht über Buchenholz.</p>
+    </div>
+  </header>
+
+  <h2>Die fünf Produkte in ihrer Verpackung</h2>
+  <div class="reihe">
+    <div class="karte"><img src="bergkaese/verpackung.svg" alt="Bergkäse-Keil in Wachspapier mit Banderole"><h3>Bergkäse, 6 Monate gereift (Bio)</h3><p>250 g · Käsekeil in Wachspapier mit Banderole</p><p class="preis">€ 7,90</p></div>
+    <div class="karte"><img src="steirerkas/verpackung.svg" alt="Steirerkas in der Holzspanschale mit Papierdeckel"><h3>Steirerkas</h3><p>200 g · Holzspanschale mit Papierdeckel</p><p class="preis">€ 5,20</p></div>
+    <div class="karte"><img src="bauernspeck/verpackung.svg" alt="Hausgeselchter Bauernspeck in Metzgerpapier mit Kordel und Anhänger"><h3>Hausgeselchter Bauernspeck</h3><p>300 g · Metzgerpapier mit Kordel und Anhänger</p><p class="preis">€ 9,80</p></div>
+    <div class="karte"><img src="hirschsalami/verpackung.svg" alt="Hirschsalami mit Banderole und Kordelschlaufe"><h3>Hirschsalami</h3><p>200 g · Banderole und Kordelschlaufe</p><p class="preis">€ 8,90</p></div>
+    <div class="karte"><img src="wildpastete/verpackung.svg" alt="Wildpastete im Schraubglas mit Etikett und Deckelsiegel"><h3>Wildpastete</h3><p>130 g · Schraubglas mit Deckelsiegel</p><p class="preis">€ 6,90</p></div>
+  </div>
+
+  <h2>Etiketten und Banderolen (flach)</h2>
+  <div class="etiketten">
+    <figure><img src="bergkaese/etikett.svg" alt="Etikett Bergkäse, 6 Monate gereift (Bio)"><figcaption>Bergkäse, 6 Monate gereift (Bio) – Akzent Käsegelb</figcaption></figure>
+    <figure><img src="steirerkas/etikett.svg" alt="Etikett Steirerkas"><figcaption>Steirerkas – Akzent Almgrün</figcaption></figure>
+    <figure><img src="bauernspeck/etikett.svg" alt="Etikett Hausgeselchter Bauernspeck"><figcaption>Hausgeselchter Bauernspeck – Akzent Selchrot</figcaption></figure>
+    <figure><img src="hirschsalami/etikett.svg" alt="Etikett Hirschsalami"><figcaption>Hirschsalami – Akzent Wildrot</figcaption></figure>
+    <figure><img src="wildpastete/etikett.svg" alt="Etikett Wildpastete"><figcaption>Wildpastete – Akzent Tannengrün</figcaption></figure>
+  </div>
+
+  <h2>Unsere eigenen Siegel</h2>
+  <div class="siegel">
+    <figure><img src="../siegel/bio.svg" alt="Siegel Bio – kontrolliert biologisch"><figcaption>Bio – kontrolliert biologisch (nur Bergkäse)</figcaption></figure>
+    <figure><img src="../siegel/heumilch.svg" alt="Siegel Heumilch von der eigenen Alm"><figcaption>Heumilch von der eigenen Alm (Bergkäse, Steirerkas)</figcaption></figure>
+    <figure><img src="../siegel/buchenholz.svg" alt="Siegel Über Buchenholz geselcht"><figcaption>Über Buchenholz geselcht (Bauernspeck, Hirschsalami)</figcaption></figure>
+  </div>
+
+  <p class="hinweis">Schulprojekt „Z'sammkommen“: Almgrund Hofkäserei &amp; Selcherei, alle Produkte und alle Siegel sind frei erfunden und keine echten Gütezeichen.</p>
+</main>
+</body>
+</html>

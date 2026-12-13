@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Z’sammkommen – 3D-Rundgang durch die Genuss-Messe</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<link rel="stylesheet" href="rundgang.css">
+</head>
+<body>
+<div id="app">
+  <div id="szene" aria-label="3D-Modell der Veranstaltung"></div>
+  <div id="marker" aria-hidden="false"></div>
+
+  <header id="kopf" class="ui">
+    <img src="../../assets/brand/logo.svg" alt="Z’sammkommen – 4 Höfe. 20 Schätze. 1 Tisch.">
+    <div class="kopf-text">
+      <strong>3D-Rundgang</strong>
+      <span>Sa., 23. Oktober 2027 · Seifenfabrik Graz</span>
+    </div>
+  </header>
+
+  <div id="aktionen" class="ui">
+    <button id="btn-tour" class="btn btn-haupt" type="button">▶ Rundgang starten</button>
+    <button id="btn-marker" class="btn" type="button" aria-pressed="true">Beschriftung</button>
+    <button id="btn-legende" class="btn" type="button" aria-pressed="true">Legende</button>
+  </div>
+
+  <aside id="legende" class="ui karte">
+    <h2>Legende</h2>
+    <ul>
+      <li><i style="background:var(--weizengold)"></i>Stand 1 · Backhof Kornblum</li>
+      <li><i style="background:var(--kernoelgruen)"></i>Stand 2 · Kernhof Sulmtal</li>
+      <li><i style="background:var(--apfelrot)"></i>Stand 3 · Obsthof Apfelleiten</li>
+      <li><i style="background:var(--holzbraun)"></i>Stand 4 · Almgrund</li>
+      <li><i class="linie"></i>Rundgang (im Uhrzeigersinn)</li>
+    </ul>
+    <p class="hinweis"><b>Maus:</b> ziehen = drehen · Rad = zoomen · rechte Taste = verschieben<br><b>Touch:</b> 1 Finger drehen · 2 Finger zoomen/verschieben</p>
+  </aside>
+
+  <aside id="info" class="ui karte" hidden>
+    <button id="info-zu" type="button" aria-label="Info schließen">×</button>
+    <div id="info-inhalt"></div>
+  </aside>
+
+  <div id="tour-leiste" class="ui" hidden>
+    <span id="tour-text">Rundgang läuft …</span>
+    <div id="tour-balken"><i></i></div>
+  </div>
+
+  <nav id="ansichten" class="ui" aria-label="Kamera-Ansichten"></nav>
+
+  <div id="laden">Der Rundgang wird aufgebaut …</div>
+</div>
+
+<div id="galerie" hidden>
+  <header>
+    <img src="../../assets/brand/logo.svg" alt="Z’sammkommen">
+    <div>
+      <h1>Rundgang in Bildern</h1>
+      <p id="galerie-hinweis">Auf diesem Gerät ist keine 3D-Darstellung (WebGL) verfügbar. Hier sind alle Ansichten als Bilder.</p>
+    </div>
+  </header>
+  <figure id="galerie-gross"><img alt=""><figcaption></figcaption></figure>
+  <div id="galerie-liste"></div>
+</div>
+
+<script src="../../assets/vendor/three.bundle.js"></script>
+<script src="rundgang.js"></script>
+</body>
+</html>

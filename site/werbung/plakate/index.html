@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z’sammkommen – Plakate (Übersicht)</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--creme);font-family:var(--f-text);color:var(--braun);line-height:1.45}
+  .rahmen{max-width:1180px;margin:0 auto;padding:36px 28px 56px}
+  header{display:flex;align-items:center;gap:28px;flex-wrap:wrap;border-bottom:2px solid var(--braun);padding-bottom:22px}
+  header img{width:220px;display:block}
+  h1{font-family:var(--f-display);font-weight:700;font-size:44px;line-height:1;margin:0;letter-spacing:-.01em}
+  header p{margin:8px 0 0;color:var(--braun-weich);font-size:17px;max-width:620px}
+  h2{font-family:var(--f-display);font-weight:700;font-size:26px;margin:40px 0 4px}
+  h2+p{margin:0 0 18px;color:var(--braun-weich)}
+  .raster{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .karte{display:block;text-decoration:none;color:inherit;background:var(--papier);border-radius:12px;padding:12px 12px 14px;box-shadow:0 2px 10px rgba(46,33,24,.12);transition:transform .15s,box-shadow .15s}
+  .karte:hover,.karte:focus{transform:translateY(-3px);box-shadow:0 8px 22px rgba(46,33,24,.22);outline:none}
+  /* verkleinerte Vorschau: die Plakatseite wird in einem Rahmen geladen und per CSS skaliert */
+  .vorschau{position:relative;width:100%;padding-top:141.42%;overflow:hidden;border-radius:4px;background:#fff;box-shadow:0 1px 4px rgba(46,33,24,.25)}
+  .vorschau iframe{position:absolute;left:0;top:0;width:832px;height:1180px;border:0;transform-origin:0 0;pointer-events:none}
+  .karte b{display:block;font-family:var(--f-display);font-weight:700;font-size:19px;line-height:1.15;margin-top:12px}
+  .karte span{display:block;font-size:14.5px;color:var(--braun-weich);margin-top:3px}
+  .karte em{display:inline-block;font-style:normal;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-top:8px;padding:3px 9px;border-radius:20px;background:var(--leinen)}
+  .hof{text-align:center;padding:20px 14px 16px;border-top:6px solid var(--braun)}
+  .hof img{display:block;height:120px;max-width:100%;margin:0 auto}
+  .hinweis{margin-top:36px;background:var(--papier);border-left:6px solid var(--weizengold);border-radius:6px;padding:14px 18px;font-size:15.5px}
+  @media(max-width:900px){.raster{grid-template-columns:repeat(2,1fr)}}
+  @media print{.karte{box-shadow:none;border:1px solid var(--leinen)}}
+</style>
+</head>
+<body>
+<div class="rahmen">
+  <header>
+    <img src="../../assets/brand/logo.svg" alt="Z’sammkommen – 4 Höfe. 20 Schätze. 1 Tisch.">
+    <div>
+      <h1>Plakate</h1>
+      <p>Alle Plakate zur Genuss-Messe am Samstag, 23. Oktober 2027, 10–17 Uhr, Seifenfabrik Graz. Auf eine Vorschau klicken, um das Plakat in voller Größe zu öffnen.</p>
+    </div>
+  </header>
+
+  <h2>Event-Plakate</h2>
+  <p>Drei Druckplakate im Format A3 hoch und die Vorlage für das handschriftliche Flipchart-Plakat.</p>
+  <div class="raster">
+    <a class="karte" href="hauptplakat.html"><div class="vorschau"><iframe src="hauptplakat.html" title="Vorschau Hauptplakat" tabindex="-1" scrolling="no"></iframe></div><b>Hauptplakat</b><span>Die gedeckte Tafel als Blickfang, Datum, Ort, Eintritt frei</span><em>A3 / A2 hoch · 1 Seite</em></a>
+    <a class="karte" href="angebotsplakat.html"><div class="vorschau"><iframe src="angebotsplakat.html" title="Vorschau Angebotsplakat" tabindex="-1" scrolling="no"></iframe></div><b>Angebotsplakat</b><span>Allerheiligen-Jausenpaket um € 39,– – nur am 23. Oktober</span><em>A3 hoch · 1 Seite</em></a>
+    <a class="karte" href="programmplakat.html"><div class="vorschau"><iframe src="programmplakat.html" title="Vorschau Programmplakat" tabindex="-1" scrolling="no"></iframe></div><b>Programmplakat</b><span>Zeitleiste für den Eingang mit Genuss-Pass-Hinweis</span><em>A3 hoch · 1 Seite</em></a>
+    <a class="karte" href="flipchart-vorlage.html"><div class="vorschau"><iframe src="flipchart-vorlage.html" title="Vorschau Flipchart-Vorlage" tabindex="-1" scrolling="no"></iframe></div><b>Flipchart-Vorlage</b><span>Handschriftliches Plakat 68 × 99 cm: Raster, Maße, Plakatschrift, Begründung</span><em>A4 hoch · 4 Seiten</em></a>
+  </div>
+
+  <h2>Firmenplakate der 4 Höfe</h2>
+  <p>Jeder Hof hat ein eigenes Plakat in seiner Hoffarbe (A3 hoch).</p>
+  <div class="raster">
+    <a class="karte hof" style="border-top-color:var(--weizengold)" href="../../firmen/backhof-kornblum/plakat.html"><img src="../../firmen/backhof-kornblum/logo.svg" alt="Backhof Kornblum"><b>Backhof Kornblum</b><span>Stand 1 · Striezel und Brot</span></a>
+    <a class="karte hof" style="border-top-color:var(--kernoelgruen)" href="../../firmen/kernhof-sulmtal/plakat.html"><img src="../../firmen/kernhof-sulmtal/logo.svg" alt="Kernhof Sulmtal"><b>Kernhof Sulmtal</b><span>Stand 2 · Kürbiskernöl</span></a>
+    <a class="karte hof" style="border-top-color:var(--apfelrot)" href="../../firmen/obsthof-apfelleiten/plakat.html"><img src="../../firmen/obsthof-apfelleiten/logo.svg" alt="Obsthof Apfelleiten"><b>Obsthof Apfelleiten</b><span>Stand 3 · Most, Saft, Sturm</span></a>
+    <a class="karte hof" style="border-top-color:var(--holzbraun)" href="../../firmen/almgrund/plakat.html"><img src="../../firmen/almgrund/logo.svg" alt="Almgrund Hofkäserei &amp; Selcherei"><b>Almgrund</b><span>Stand 4 · Käse und Speck</span></a>
+  </div>
+
+  <p class="hinweis"><b>Drucken:</b> Plakat öffnen, dann Strg + P. Papierformat A3 (Flipchart-Vorlage: A4), Hochformat, Ränder „Keine“, „Hintergrundgrafiken“ einschalten. Für A2 das A3-Plakat im Copyshop auf 141 % vergrößern lassen.</p>
+</div>
+<script>
+/* Vorschauen auf Kartenbreite skalieren (ohne Internet, nur lokales Skript) */
+(function(){
+  function passeAn(){
+    var v=document.querySelectorAll('.vorschau');
+    for(var i=0;i<v.length;i++){var f=v[i].querySelector('iframe');f.style.transform='scale('+(v[i].clientWidth/800)+')';f.style.left=(-16*v[i].clientWidth/800)+'px';f.style.top=(-16*v[i].clientWidth/800)+'px';}
+  }
+  window.addEventListener('resize',passeAn);passeAn();
+})();
+</script>
+</body>
+</html>

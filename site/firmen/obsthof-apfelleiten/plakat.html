@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obsthof Apfelleiten – Firmenplakat A3</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  html,body{margin:0;padding:0}
+  body{background:#d9d2c4;font-family:var(--f-text);color:var(--braun)}
+  .blatt{--u:min(1mm,calc((100vw - 32px)/297));position:relative;width:calc(297*var(--u));height:calc(420*var(--u));margin:16px auto;overflow:hidden;background:var(--apfelrot);box-shadow:0 6px 30px rgba(46,33,24,.35)}
+  .blatt *{box-sizing:border-box}
+  .logo{position:absolute;left:50%;top:calc(9*var(--u));width:calc(50*var(--u));transform:translateX(-50%)}
+  .logo img{display:block;width:100%}
+  .bild{position:absolute;left:calc(24*var(--u));top:calc(63*var(--u));width:calc(249*var(--u));height:calc(122*var(--u))}
+  .bild svg{display:block;width:100%;height:100%}
+  h1{position:absolute;left:0;right:0;top:calc(197*var(--u));margin:0;text-align:center;font-family:var(--f-display);font-weight:600;font-size:calc(26*var(--u));line-height:1.05;letter-spacing:-.015em;color:var(--papier)}
+  h1 span{display:block;white-space:nowrap}
+  h1 .hell{font-style:italic;font-weight:500;color:#F6C9BE}
+  .claim{position:absolute;left:0;right:0;top:calc(262*var(--u));margin:0;text-align:center;font-family:var(--f-hand);font-weight:600;font-size:calc(13*var(--u));line-height:1;color:var(--papier)}
+  .sortiment{position:absolute;left:0;right:0;top:calc(283*var(--u));height:calc(55*var(--u));background:var(--creme);display:flex;justify-content:center;gap:calc(1*var(--u));padding:calc(1.5*var(--u)) calc(16*var(--u)) 0}
+  .sortiment figure{margin:0;width:calc(50*var(--u));text-align:center}
+  .sortiment img{display:block;width:calc(38*var(--u));height:calc(38*var(--u));margin:0 auto;object-fit:contain}
+  .sortiment figcaption{font-weight:600;font-size:calc(4.3*var(--u));line-height:1.2;margin-top:calc(.2*var(--u));white-space:nowrap}
+  .sortiment b{font-family:var(--f-display);font-weight:700;color:#8E2620;display:block;font-size:calc(5.4*var(--u))}
+  .aktion{position:absolute;left:0;right:0;top:calc(338*var(--u));bottom:0;background:var(--braun);color:var(--creme);padding:calc(10*var(--u)) calc(22*var(--u)) 0;display:flex;gap:calc(12*var(--u));align-items:flex-start}
+  .aktion .bei{flex:0 0 calc(104*var(--u))}
+  .aktion .ruf{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:calc(11.5*var(--u));line-height:1;margin:0 0 calc(4*var(--u));white-space:nowrap}
+  .aktion .bei img{display:block;width:calc(98*var(--u))}
+  .aktion .wann{flex:1;border-left:calc(.7*var(--u)) solid var(--apfelrot);padding-left:calc(11*var(--u));margin-top:calc(1*var(--u))}
+  .aktion .datum{font-family:var(--f-display);font-weight:700;font-size:calc(17.5*var(--u));line-height:1;color:#EFA596;margin:0;white-space:nowrap;letter-spacing:-.01em}
+  .aktion .ort{font-weight:600;font-size:calc(8.6*var(--u));line-height:1.2;margin:calc(3.5*var(--u)) 0 calc(5*var(--u));white-space:nowrap}
+  .aktion .stand{display:inline-block;background:var(--apfelrot);color:var(--papier);font-family:var(--f-display);font-weight:700;font-size:calc(10.5*var(--u));line-height:1;padding:calc(2.6*var(--u)) calc(6*var(--u)) calc(3.2*var(--u));border-radius:calc(10*var(--u))}
+  .aktion .extra{display:inline-block;vertical-align:middle;margin-left:calc(4*var(--u));font-family:var(--f-hand);font-weight:600;font-size:calc(8.6*var(--u));line-height:.95;color:#EFA596}
+  .aktion .fuss{position:absolute;left:calc(22*var(--u));right:calc(22*var(--u));bottom:calc(5.5*var(--u));margin:0;font-size:calc(3.9*var(--u));letter-spacing:.03em;color:#cbbfa9;display:flex;justify-content:space-between}
+  @page{size:A3 portrait;margin:0}
+  @media print{
+    html,body{width:297mm;height:420mm;background:none}
+    .blatt{--u:1mm;margin:0;box-shadow:none;page-break-inside:avoid;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<!-- Firmenplakat A3 hoch (297 × 420 mm). Drucken: A3, Hochformat, Ränder „keine“, Hintergrundgrafiken an. -->
+<main class="blatt">
+  <div class="logo"><img src="logo-negativ.svg" alt="Obsthof Apfelleiten – Most · Saft · Sturm vom Hang"></div>
+
+  <div class="bild">
+    <svg viewBox="0 0 538 264" role="img" aria-label="Eine Flasche Schilcher-Sturm mit losem Gärverschluss, ein gefülltes Glas, Äpfel und Trauben vor dem Hang"><clipPath id="oval"><ellipse cx="269" cy="134" rx="262" ry="126"/></clipPath><ellipse cx="269" cy="134" rx="262" ry="126" fill="#FBF7EE"/><g clip-path="url(#oval)"><path d="M0 178C120 172 300 128 538 40V264H0Z" fill="#F6E4DA"/><path d="M0 214C140 210 330 172 538 104V264H0Z" fill="#EFD0C4"/><path d="M396.0 92.0v12.0" stroke="#B98A6C" stroke-width="1.6"/><circle cx="396.0" cy="92.0" r="7.0" fill="#8FA65E"/><path d="M430.0 79.0v12.5" stroke="#B98A6C" stroke-width="1.6"/><circle cx="430.0" cy="79.0" r="7.5" fill="#8FA65E"/><path d="M466.0 65.0v13.0" stroke="#B98A6C" stroke-width="1.6"/><circle cx="466.0" cy="65.0" r="8.0" fill="#8FA65E"/><path d="M350.0 150.0v12.0" stroke="#B98A6C" stroke-width="1.6"/><circle cx="350.0" cy="150.0" r="7.0" fill="#8FA65E"/><path d="M388.0 138.0v12.5" stroke="#B98A6C" stroke-width="1.6"/><circle cx="388.0" cy="138.0" r="7.5" fill="#8FA65E"/><path d="M428.0 125.0v13.0" stroke="#B98A6C" stroke-width="1.6"/><circle cx="428.0" cy="125.0" r="8.0" fill="#8FA65E"/><path d="M470.0 110.0v13.5" stroke="#B98A6C" stroke-width="1.6"/><circle cx="470.0" cy="110.0" r="8.5" fill="#8FA65E"/></g><ellipse cx="269" cy="134" rx="246" ry="111" fill="none" stroke="#A8322B" stroke-width="1.6"/><ellipse cx="262" cy="216" rx="196" ry="13" fill="#D9B5A6"/><g transform="translate(128,214)"><path d="M-2 -60C6 -74 22 -80 36 -76C34 -62 18 -52 -2 -60Z" fill="#5E7A34"/><path d="M-2 -58C-4 -66 -8 -72 -14 -76" fill="none" stroke="#2E2118" stroke-width="3.5" stroke-linecap="round"/><circle cx="-22" cy="-48" r="12" fill="#5B4369"/><circle cx="-26" cy="-52" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="0" cy="-48" r="12" fill="#4A3558"/><circle cx="-4" cy="-52" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="22" cy="-48" r="12" fill="#5B4369"/><circle cx="18" cy="-52" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="-33" cy="-30" r="12" fill="#4A3558"/><circle cx="-37" cy="-34" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="-11" cy="-30" r="12" fill="#5B4369"/><circle cx="-15" cy="-34" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="11" cy="-30" r="12" fill="#4A3558"/><circle cx="7" cy="-34" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="33" cy="-30" r="12" fill="#5B4369"/><circle cx="29" cy="-34" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="-22" cy="-12" r="12" fill="#4A3558"/><circle cx="-26" cy="-16" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="0" cy="-12" r="12" fill="#5B4369"/><circle cx="-4" cy="-16" r="3.2" fill="#FBF7EE" opacity=".45"/><circle cx="22" cy="-12" r="12" fill="#4A3558"/><circle cx="18" cy="-16" r="3.2" fill="#FBF7EE" opacity=".45"/></g><g transform="translate(180.0,18.0)"><path d="M21.8 10.0 V58.8 C21.8 70.1 0 74.2 0 87.4 V190.0 Q0 196.0 6 196.0 H60.0 Q66.0 196.0 66.0 190.0 V87.4 C66.0 74.2 44.2 70.1 44.2 58.8 V10.0 Z" fill="#EFD3D4"/><clipPath id="c0"><path d="M21.8 10.0 V58.8 C21.8 70.1 0 74.2 0 87.4 V190.0 Q0 196.0 6 196.0 H60.0 Q66.0 196.0 66.0 190.0 V87.4 C66.0 74.2 44.2 70.1 44.2 58.8 V10.0 Z"/></clipPath><rect x="0" y="42.3" width="66.0" height="196.0" fill="#D9899A" clip-path="url(#c0)"/><rect x="8.6" y="91.4" width="3.5" height="90.6" rx="1.7" fill="#FFFFFF" opacity=".35"/><path d="M18.8 20 V7 Q18.8 -1 26.8 -1 H39.2 Q47.2 -1 47.2 7 V20 Z" fill="#C9566B"/><circle cx="33.0" cy="5" r="2.2" fill="#2E2118"/><rect x="2" y="92.1" width="62.0" height="72.5" rx="3" fill="#FBF7EE"/><rect x="2" y="144.3" width="62.0" height="12.3" fill="#C9566B"/><g transform="translate(33.0,119.0) scale(0.2200) translate(-100,-105)"><path d="M100 65C89 51 62 46 45 62C26 80 27 119 43 147C55 168 75 182 92 176C97 174 103 174 108 176C125 182 145 168 157 147C173 119 174 80 155 62C138 46 111 51 100 65Z" fill="#A8322B"/><path d="M100 67C100 53 103 43 109.5 33" fill="none" stroke="#2E2118" stroke-width="7" stroke-linecap="round"/><path d="M111 48C117 28 139 19 159 24C156 44 134 56 111 48Z" fill="#5E7A34"/></g></g><circle cx="196.0" cy="92.0" r="2.2" fill="#FBF7EE" opacity=".8"/><circle cx="226.0" cy="84.0" r="1.8" fill="#FBF7EE" opacity=".8"/><circle cx="212.0" cy="74.0" r="2.6" fill="#FBF7EE" opacity=".8"/><circle cx="232.0" cy="100.0" r="2.0" fill="#FBF7EE" opacity=".8"/><circle cx="200.0" cy="70.0" r="1.6" fill="#FBF7EE" opacity=".8"/><g transform="translate(268,118)"><path d="M0 0L7 88Q8 96 16 96H48Q56 96 57 88L64 0Z" fill="#F1E2DF"/><clipPath id="glas"><path d="M0 0L7 88Q8 96 16 96H48Q56 96 57 88L64 0Z"/></clipPath><g clip-path="url(#glas)"><rect x="0" y="20" width="64" height="80" fill="#D9899A"/><circle cx="6" cy="20" r="6.0" fill="#FBF7EE"/><circle cx="17" cy="20" r="7.0" fill="#FBF7EE"/><circle cx="29" cy="20" r="6.0" fill="#FBF7EE"/><circle cx="40" cy="20" r="7.5" fill="#FBF7EE"/><circle cx="51" cy="20" r="6.0" fill="#FBF7EE"/><circle cx="60" cy="20" r="6.0" fill="#FBF7EE"/><circle cx="18" cy="74" r="2.4" fill="#FBF7EE" opacity=".8"/><circle cx="40" cy="66" r="2.0" fill="#FBF7EE" opacity=".8"/><circle cx="28" cy="52" r="2.8" fill="#FBF7EE" opacity=".8"/><circle cx="46" cy="44" r="1.8" fill="#FBF7EE" opacity=".8"/><circle cx="15" cy="42" r="2.0" fill="#FBF7EE" opacity=".8"/><circle cx="34" cy="82" r="1.8" fill="#FBF7EE" opacity=".8"/></g><path d="M10 30L15 82" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity=".5"/></g><circle cx="292" cy="104" r="3.0" fill="none" stroke="#C9566B" stroke-width="1.6"/><circle cx="304" cy="90" r="2.2" fill="none" stroke="#C9566B" stroke-width="1.6"/><circle cx="286" cy="80" r="1.8" fill="none" stroke="#C9566B" stroke-width="1.6"/><g transform="translate(432.0,210.0) scale(0.4933) translate(-100,-178)"><path d="M100 65C89 51 62 46 45 62C26 80 27 119 43 147C55 168 75 182 92 176C97 174 103 174 108 176C125 182 145 168 157 147C173 119 174 80 155 62C138 46 111 51 100 65Z" fill="#C8922E"/><path d="M52 78C42 92 42 114 49 130" fill="none" stroke="#E3B863" stroke-width="9" stroke-linecap="round"/><path d="M100 67C100 53 103 43 109.5 33" fill="none" stroke="#2E2118" stroke-width="6.5" stroke-linecap="round"/><path d="M111 48C117 28 139 19 159 24C156 44 134 56 111 48Z" fill="#5E7A34"/></g><g transform="translate(382.0,216.0) scale(0.6400) translate(-100,-178)"><path d="M100 65C89 51 62 46 45 62C26 80 27 119 43 147C55 168 75 182 92 176C97 174 103 174 108 176C125 182 145 168 157 147C173 119 174 80 155 62C138 46 111 51 100 65Z" fill="#A8322B"/><path d="M52 78C42 92 42 114 49 130" fill="none" stroke="#C9564C" stroke-width="9" stroke-linecap="round"/><path d="M100 67C100 53 103 43 109.5 33" fill="none" stroke="#2E2118" stroke-width="6.5" stroke-linecap="round"/><path d="M111 48C117 28 139 19 159 24C156 44 134 56 111 48Z" fill="#5E7A34"/></g></svg>
+  </div>
+
+  <h1><span>Der Herbst prickelt.</span><span class="hell">Nur ein paar Wochen.</span></h1>
+  <p class="claim">Vom Hang ins Glas.</p>
+
+  <div class="sortiment">
+    <figure><img src="produkte/schilcher-sturm/verpackung.svg" alt="Schilcher-Sturm in der Verpackung"><figcaption>Schilcher-Sturm<b>€&nbsp;6,90</b></figcaption></figure>
+    <figure><img src="produkte/apfelmost/verpackung.svg" alt="Apfelmost in der Verpackung"><figcaption>Apfelmost<b>€&nbsp;5,50</b></figcaption></figure>
+    <figure><img src="produkte/apfelsaft/verpackung.svg" alt="Bio-Apfelsaft in der Verpackung"><figcaption>Bio-Apfelsaft<b>€&nbsp;3,40</b></figcaption></figure>
+    <figure><img src="produkte/apfelchips/verpackung.svg" alt="Bio-Apfelchips in der Verpackung"><figcaption>Bio-Apfelchips<b>€&nbsp;3,90</b></figcaption></figure>
+    <figure><img src="produkte/apfel-balsamessig/verpackung.svg" alt="Apfel-Balsamessig in der Verpackung"><figcaption>Apfel-Balsamessig<b>€&nbsp;8,90</b></figcaption></figure>
+  </div>
+
+  <div class="aktion">
+    <div class="bei">
+      <p class="ruf">Kosten Sie uns bei</p>
+      <img src="../../assets/brand/logo-negativ.svg" alt="Z’sammkommen – 4 Höfe. 20 Schätze. 1 Tisch.">
+    </div>
+    <div class="wann">
+      <p class="datum">Sa 23.10.2027</p>
+      <p class="ort">10–17 Uhr · Seifenfabrik Graz</p>
+      <span class="stand">Stand 3</span><span class="extra">15:00 Uhr<br>Käse &amp; Most</span>
+    </div>
+    <p class="fuss"><span>Schilcher-Sturm und Apfelmost enthalten Alkohol – Abgabe erst ab 16 Jahren</span><span>Obsthof Apfelleiten · Leitenweg 12 · 8182 Puch bei Weiz</span></p>
+  </div>
+</main>
+</body>
+</html>

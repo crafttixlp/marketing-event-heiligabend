@@ -1,0 +1,29 @@
+/* Z'sammkommen – gemeinsame Regeln für die Event-Plakate (A3 hoch, 297 × 420 mm).
+   Am Bildschirm als Blatt (Einheit --u = 1 mm, verkleinert auf Fensterbreite), im Druck genau 1 Seite. */
+html,body{margin:0;padding:0}
+body{background:#d9d2c4;font-family:var(--f-text);color:var(--braun)}
+.blatt{--u:min(1mm,calc((100vw - 32px)/297));position:relative;width:calc(297*var(--u));height:calc(420*var(--u));margin:16px auto;overflow:hidden;background:var(--creme);box-shadow:0 6px 30px rgba(46,33,24,.35)}
+.blatt *{box-sizing:border-box}
+.blatt p,.blatt h1,.blatt h2,.blatt h3,.blatt ul,.blatt ol,.blatt figure{margin:0;padding:0}
+.blatt img,.blatt svg{display:block}
+.abs{position:absolute}
+.mitte{left:0;right:0;text-align:center}
+.nw{white-space:nowrap}
+.display{font-family:var(--f-display)}
+.hand{font-family:var(--f-hand)}
+/* Logo ohne Slogan-Zeile (Slogan steht groß am Plakat): unteren Teil des Logos abschneiden */
+.logo-kurz{overflow:hidden}
+.logo-kurz img{width:100%}
+.pille{display:inline-block;font-family:var(--f-display);font-weight:700;line-height:1;border-radius:calc(20*var(--u));white-space:nowrap}
+/* QR-Platzhalter */
+.qr{background:var(--papier);border-radius:calc(3*var(--u));padding:calc(3*var(--u))}
+.qr svg{width:100%;height:100%}
+/* Leiste mit den 4 Hoflogos */
+.hoefe{position:absolute;left:0;right:0;bottom:0;background:var(--papier);display:flex;align-items:center;justify-content:space-between}
+.hoefe img{width:auto}
+@page{size:A3 portrait;margin:0}
+@media print{
+  html,body{width:297mm;height:420mm;background:none}
+  .blatt{--u:1mm;margin:0;box-shadow:none;page-break-inside:avoid;break-inside:avoid}
+  .nurschirm{display:none!important}
+}
