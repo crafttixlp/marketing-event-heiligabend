@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z’sammkommen – Hauptplakat A3 (Foto-Fassung)</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<link rel="stylesheet" href="plakate.css">
+<style>
+
+  .blatt{background:var(--braun);color:var(--creme)}
+  /* Blickfang: Foto der Tafel, vollflächig, nie verzerrt */
+  .foto{left:0;top:0;width:100%;height:calc(328*var(--u));object-fit:cover;object-position:50% 78%}
+  /* dezenter Verlauf oben (Lesbarkeit Logo/Slogan) und unten (Übergang ins Infoband) */
+  .verlauf{left:0;top:0;width:100%;height:calc(328*var(--u));background:
+    linear-gradient(180deg,rgba(30,20,13,.84) 0,rgba(30,20,13,.76) 26%,rgba(30,20,13,.45) 37%,rgba(30,20,13,0) 47%),
+    linear-gradient(0deg,rgba(46,33,24,1) 0,rgba(46,33,24,0) 9%)}
+  .logo-kurz{left:50%;top:calc(17*var(--u));width:calc(170*var(--u));height:calc(54.9*var(--u));transform:translateX(-50%)}
+  h1{top:calc(81*var(--u));font-family:var(--f-display);font-weight:700;font-size:calc(19.5*var(--u));line-height:1;letter-spacing:-.012em;color:var(--papier)}
+  .unter{top:calc(105.5*var(--u));font-family:var(--f-hand);font-weight:600;font-size:calc(13.5*var(--u));line-height:1;color:#E6B455}
+  .info{left:0;right:0;top:calc(322*var(--u));height:calc(66*var(--u));background:var(--braun);color:var(--creme)}
+  .datum{left:calc(21*var(--u));top:calc(6.5*var(--u));font-family:var(--f-display);font-weight:700;font-size:calc(17.6*var(--u));line-height:1;color:#E6B455;letter-spacing:-.012em}
+  .ort{left:calc(21*var(--u));top:calc(28.5*var(--u));font-weight:600;font-size:calc(9.6*var(--u));line-height:1.1}
+  .frei{left:calc(21*var(--u));top:calc(44*var(--u));display:flex;align-items:center;gap:calc(6*var(--u))}
+  .frei .pille{background:var(--weizengold);color:var(--braun);font-size:calc(9.4*var(--u));padding:calc(2.4*var(--u)) calc(6*var(--u)) calc(3*var(--u))}
+  .frei span.hand{font-size:calc(9.6*var(--u));font-weight:600;line-height:1;color:#E9DFCB}
+  .qr{right:calc(21*var(--u));top:calc(3.5*var(--u));width:calc(46*var(--u));height:calc(46*var(--u))}
+  .qrtext{right:calc(21*var(--u));top:calc(52.5*var(--u));width:calc(46*var(--u));text-align:center;white-space:nowrap;font-size:calc(4.3*var(--u));font-weight:600;letter-spacing:.04em;color:#cbbfa9;line-height:1.15}
+  .hoefe{height:calc(32*var(--u));padding:0 calc(24*var(--u));background:var(--creme)}
+  .hoefe img{height:calc(25*var(--u))}
+
+</style>
+</head>
+<body>
+<!-- Event-Hauptplakat, Foto-Fassung, A2/A3 hoch (angelegt 297 × 420 mm; A2 = 141 % vergrößert). Drucken: A3, Hochformat, Ränder „keine“, Hintergrundgrafiken an.
+     Zweite Fassung mit Illustration: hauptplakat.html -->
+<main class="blatt">
+  <img class="abs foto" src="../../fotos/tafel-hoch.jpg" alt="Lange gedeckte Holztafel in der Halle mit Striezel, Brot, Kernöl, Most, Käse und Speck; vier Tischläufer in den Farben der vier Höfe">
+  <div class="abs verlauf"></div>
+  <div class="abs logo-kurz"><img src="../../assets/brand/logo-negativ.svg" alt="Z’sammkommen"></div>
+  <h1 class="abs mitte nw">4 Höfe. 20 Schätze. 1 Tisch.</h1>
+  <p class="abs mitte unter nw">Die Genuss-Messe zu Allerheiligen</p>
+
+  <div class="abs info">
+    <p class="abs datum nw">Sa, 23. Oktober 2027</p>
+    <p class="abs ort nw">10–17 Uhr · Seifenfabrik Graz</p>
+    <p class="abs frei"><span class="pille">Eintritt frei</span><span class="hand nw">Kosten, kaufen, z’sammkommen.</span></p>
+    <div class="abs qr"><svg viewBox="0 0 100 100" role="img" aria-label="Platzhalter für den QR-Code zur Event-Seite">
+<rect x="1.5" y="1.5" width="97" height="97" rx="4" fill="none" stroke="#2E2118" stroke-width="1.6" stroke-dasharray="4 3"/>
+<g fill="none" stroke="#2E2118" stroke-width="5"><rect x="10.5" y="10.5" width="20" height="20"/><rect x="69.5" y="10.5" width="20" height="20"/><rect x="10.5" y="69.5" width="20" height="20"/></g>
+<g fill="#2E2118"><rect x="16.5" y="16.5" width="8" height="8"/><rect x="75.5" y="16.5" width="8" height="8"/><rect x="16.5" y="75.5" width="8" height="8"/>
+<rect x="40" y="10" width="6" height="6"/><rect x="52" y="16" width="6" height="6"/><rect x="40" y="24" width="6" height="6"/><rect x="10" y="40" width="6" height="6"/><rect x="22" y="52" width="6" height="6"/><rect x="84" y="40" width="6" height="6"/><rect x="78" y="52" width="6" height="6"/><rect x="40" y="84" width="6" height="6"/><rect x="52" y="78" width="6" height="6"/><rect x="72" y="72" width="6" height="6"/><rect x="84" y="84" width="6" height="6"/><rect x="72" y="84" width="6" height="6"/><rect x="84" y="72" width="6" height="6"/></g>
+<g transform="translate(50,50) scale(.2) translate(-100,-100)"><circle cx="100" cy="100" r="118" fill="#FBF7EE"/>
+<path d="M22.38 80.65 A80 80 0 0 1 80.65 22.38" fill="none" stroke="#C8922E" stroke-width="19" stroke-linecap="round"/><path d="M119.35 22.38 A80 80 0 0 1 177.62 80.65" fill="none" stroke="#2F4A2B" stroke-width="19" stroke-linecap="round"/><path d="M177.62 119.35 A80 80 0 0 1 119.35 177.62" fill="none" stroke="#A8322B" stroke-width="19" stroke-linecap="round"/><path d="M80.65 177.62 A80 80 0 0 1 22.38 119.35" fill="none" stroke="#6B4428" stroke-width="19" stroke-linecap="round"/><circle cx="100" cy="100" r="42" fill="none" stroke="#2E2118" stroke-width="18"/><circle cx="100" cy="100" r="20" fill="#2E2118"/></g>
+</svg></div>
+    <p class="abs qrtext">QR zur Event-Seite</p>
+  </div>
+  <div class="hoefe">
+    <img src="../../firmen/backhof-kornblum/logo.svg" alt="Backhof Kornblum – Steirische Backtradition">
+    <img src="../../firmen/kernhof-sulmtal/logo.svg" alt="Kernhof Sulmtal – Kürbiskernöl aus eigener Presse">
+    <img src="../../firmen/obsthof-apfelleiten/logo.svg" alt="Obsthof Apfelleiten – Most, Saft, Sturm vom Hang">
+    <img src="../../firmen/almgrund/logo.svg" alt="Almgrund – Hofkäserei &amp; Selcherei">
+  </div>
+</main>
+</body>
+</html>

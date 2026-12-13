@@ -24,8 +24,8 @@ body{background:#d9d2c4;font-family:var(--f-text);color:var(--braun);--u:min(1mm
 .t-logo{position:absolute;left:calc(14*var(--u));top:calc(15*var(--u));width:calc(72*var(--u));height:calc(23.2*var(--u));overflow:hidden}
 .t-logo img{width:100%}
 .t-slogan{position:absolute;left:0;right:0;top:calc(44*var(--u));text-align:center;font-family:var(--f-display);font-style:italic;font-weight:500;font-size:calc(5.5*var(--u));line-height:1;white-space:nowrap;letter-spacing:-.005em}
-.t-bild{position:absolute;left:calc(10*var(--u));top:calc(63*var(--u));width:calc(80*var(--u));height:calc(98*var(--u))}
-.t-bild svg{width:100%;height:100%}
+.t-bild{position:absolute;left:0;top:calc(57*var(--u));width:100%;height:calc(104*var(--u))}
+.t-bild img{width:100%;height:100%;object-fit:cover;object-position:50% 84%}
 .t-fuss{position:absolute;left:0;right:0;top:calc(161*var(--u));bottom:0;background:var(--braun);color:var(--creme);text-align:center;padding-top:calc(11.5*var(--u))}
 .t-datum{font-family:var(--f-display);font-weight:700;font-size:calc(6.4*var(--u));line-height:1;color:#E6B455;white-space:nowrap;letter-spacing:-.01em}
 .t-ort{margin-top:calc(5*var(--u)) !important;font-weight:600;font-size:calc(4.6*var(--u));line-height:1;display:flex;justify-content:center;gap:calc(3.2*var(--u));white-space:nowrap}
@@ -36,7 +36,7 @@ body{background:#d9d2c4;font-family:var(--f-text);color:var(--braun);--u:min(1mm
 .kicker{font-weight:700;font-size:calc(2.55*var(--u));letter-spacing:.15em;text-transform:uppercase;color:var(--apfelrot)}
 .p-rueck h2{font-family:var(--f-display);font-weight:700;font-size:calc(8.6*var(--u));line-height:1.02;letter-spacing:-.012em;margin-top:calc(2.6*var(--u))}
 .korb{position:relative;width:calc(60*var(--u));margin:calc(5*var(--u)) 0 0 calc(5*var(--u))}
-.korb svg{width:100%}
+.korb img{width:100%;height:calc(46*var(--u));object-fit:cover;object-position:45% 45%;border-radius:calc(2.5*var(--u))}
 .preis{position:absolute;right:calc(-17*var(--u));top:calc(1*var(--u));width:calc(26*var(--u));height:calc(26*var(--u));border-radius:50%;background:var(--apfelrot);color:var(--papier);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(8deg)}
 .preis small{font-family:var(--f-hand);font-size:calc(4.4*var(--u));line-height:.8}
 .preis b{font-family:var(--f-display);font-weight:700;font-size:calc(7*var(--u));line-height:1.05;white-space:nowrap}
@@ -95,16 +95,19 @@ body{background:#d9d2c4;font-family:var(--f-text);color:var(--braun);--u:min(1mm
 
 /* ---------- Innen Mitte/rechts: die 4 Höfe */
 .p-hoefe{display:flex;flex-direction:column;background:var(--braun)}
-.hof{flex:1;background:var(--hf);color:var(--papier);padding:calc(8.5*var(--u)) calc(10*var(--u)) 0}
+.hof{flex:1;background:var(--hf);color:var(--papier);padding:calc(7*var(--u)) calc(10*var(--u)) 0}
 .hof.hell{color:var(--braun)}
-.hof-kopf{display:flex;justify-content:space-between;align-items:flex-start;height:calc(35*var(--u))}
+.hof-kopf{display:flex;justify-content:space-between;align-items:flex-start;height:calc(27*var(--u))}
 .hof.hell .hof-kopf img{filter:brightness(0);opacity:.84}
-.hof-kopf img{height:calc(32*var(--u));width:auto;max-width:calc(50*var(--u));object-fit:contain;object-position:left top}
-.stand{text-align:center;border:calc(.35*var(--u)) solid currentColor;border-radius:50%;width:calc(19*var(--u));height:calc(19*var(--u));display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hof-kopf img{height:calc(25.5*var(--u));width:auto;max-width:calc(50*var(--u));object-fit:contain;object-position:left top}
+.stand{text-align:center;border:calc(.35*var(--u)) solid currentColor;border-radius:50%;width:calc(18*var(--u));height:calc(18*var(--u));display:flex;flex-direction:column;align-items:center;justify-content:center}
 .stand span{font-size:calc(2.1*var(--u));font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1}
 .stand b{font-family:var(--f-display);font-weight:700;font-size:calc(9*var(--u));line-height:.95}
-.hof ul{margin-top:calc(3.5*var(--u)) !important}
-.hof li{font-weight:600;font-size:calc(3.45*var(--u));line-height:1;padding:calc(2.25*var(--u)) 0 calc(2.35*var(--u));border-top:calc(.2*var(--u)) solid rgba(251,247,238,.32)}
+/* kleine Produktfotos (abgerundete Quadrate, nie verzerrt) */
+.hof-fotos{display:flex;gap:calc(2*var(--u));margin-top:calc(2*var(--u)) !important}
+.hof-fotos img{flex:1;min-width:0;aspect-ratio:1/1;object-fit:cover;border-radius:calc(1.8*var(--u))}
+.hof ul{margin-top:calc(3*var(--u)) !important}
+.hof li{font-weight:600;font-size:calc(3.45*var(--u));line-height:1;padding:calc(1.95*var(--u)) 0 calc(2.05*var(--u));border-top:calc(.2*var(--u)) solid rgba(251,247,238,.32)}
 .hof.hell li{border-top-color:rgba(46,33,24,.3)}
 .leiste{flex:none;height:calc(22*var(--u));background:var(--braun);color:var(--creme);display:flex;align-items:center;padding:0 calc(10*var(--u));gap:calc(5*var(--u))}
 .leiste p{flex:1;display:flex;align-items:center;gap:calc(2.2*var(--u));font-size:calc(2.45*var(--u));line-height:1.25;color:#cbbfa9;white-space:nowrap}

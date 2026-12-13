@@ -29,7 +29,9 @@
   .hof{text-align:center;padding:20px 14px 16px;border-top:6px solid var(--braun)}
   .hof img{display:block;height:120px;max-width:100%;margin:0 auto}
   .hinweis{margin-top:36px;background:var(--papier);border-left:6px solid var(--weizengold);border-radius:6px;padding:14px 18px;font-size:15.5px}
-  @media(max-width:900px){.raster{grid-template-columns:repeat(2,1fr)}}
+  .raster.fuenf{grid-template-columns:repeat(5,1fr);gap:16px}
+  .raster.fuenf .karte b{font-size:17px}
+  @media(max-width:900px){.raster,.raster.fuenf{grid-template-columns:repeat(2,1fr)}}
   @media print{.karte{box-shadow:none;border:1px solid var(--leinen)}}
 </style>
 </head>
@@ -44,9 +46,10 @@
   </header>
 
   <h2>Event-Plakate</h2>
-  <p>Drei Druckplakate im Format A3 hoch und die Vorlage für das handschriftliche Flipchart-Plakat.</p>
-  <div class="raster">
-    <a class="karte" href="hauptplakat.html"><div class="vorschau"><iframe src="hauptplakat.html" title="Vorschau Hauptplakat" tabindex="-1" scrolling="no"></iframe></div><b>Hauptplakat</b><span>Die gedeckte Tafel als Blickfang, Datum, Ort, Eintritt frei</span><em>A3 / A2 hoch · 1 Seite</em></a>
+  <p>Das Hauptplakat in zwei Fassungen (Foto und Illustration), zwei weitere Druckplakate im Format A3 hoch und die Vorlage für das handschriftliche Flipchart-Plakat.</p>
+  <div class="raster fuenf">
+    <a class="karte" href="hauptplakat-foto.html"><div class="vorschau"><iframe src="hauptplakat-foto.html" title="Vorschau Hauptplakat Foto-Fassung" tabindex="-1" scrolling="no"></iframe></div><b>Hauptplakat · Foto</b><span>Die gedeckte Tafel als Foto, Datum, Ort, Eintritt frei</span><em>A3 / A2 hoch · 1 Seite</em></a>
+    <a class="karte" href="hauptplakat.html"><div class="vorschau"><iframe src="hauptplakat.html" title="Vorschau Hauptplakat" tabindex="-1" scrolling="no"></iframe></div><b>Hauptplakat · Illustration</b><span>Die gedeckte Tafel als Zeichnung, Datum, Ort, Eintritt frei</span><em>A3 / A2 hoch · 1 Seite</em></a>
     <a class="karte" href="angebotsplakat.html"><div class="vorschau"><iframe src="angebotsplakat.html" title="Vorschau Angebotsplakat" tabindex="-1" scrolling="no"></iframe></div><b>Angebotsplakat</b><span>Allerheiligen-Jausenpaket um € 39,– – nur am 23. Oktober</span><em>A3 hoch · 1 Seite</em></a>
     <a class="karte" href="programmplakat.html"><div class="vorschau"><iframe src="programmplakat.html" title="Vorschau Programmplakat" tabindex="-1" scrolling="no"></iframe></div><b>Programmplakat</b><span>Zeitleiste für den Eingang mit Genuss-Pass-Hinweis</span><em>A3 hoch · 1 Seite</em></a>
     <a class="karte" href="flipchart-vorlage.html"><div class="vorschau"><iframe src="flipchart-vorlage.html" title="Vorschau Flipchart-Vorlage" tabindex="-1" scrolling="no"></iframe></div><b>Flipchart-Vorlage</b><span>Handschriftliches Plakat 68 × 99 cm: Raster, Maße, Plakatschrift, Begründung</span><em>A4 hoch · 4 Seiten</em></a>

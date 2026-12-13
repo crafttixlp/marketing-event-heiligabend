@@ -410,3 +410,17 @@ h2 em{font-style:italic;font-weight:500;color:var(--gold-dunkel)}
 .vorschau a:hover img,.vorschau-staende a:hover img{transform:scale(1.03)}
 .vorschau span,.vorschau-staende span{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;background:linear-gradient(transparent,rgba(46,33,24,.8));color:#fff;font-weight:700;font-size:15px}
 @media (max-width:900px){.vorschau{grid-template-columns:1fr}.vorschau-staende{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- Fotos ---------- */
+.hero__foto{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px;box-shadow:0 22px 44px rgba(46,33,24,.3)}
+.zuruf--hero{background:var(--papier);padding:8px 16px 11px;border-radius:10px;box-shadow:0 6px 16px rgba(46,33,24,.25)}
+img.korb{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:20px;box-shadow:0 12px 28px rgba(0,0,0,.35)}
+.punkt__foto{float:right;width:132px;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin:0 0 8px 18px}
+.punkt > div::after{content:"";display:block;clear:both}
+.ecke__foto{display:block;width:calc(100% + 56px);margin:-30px -28px 22px;max-width:none;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius) var(--radius) 0 0}
+@media (max-width:600px){
+  .hero__foto{border-radius:20px}
+  .angebot__mitte{flex-wrap:wrap;justify-content:center}
+  img.korb{flex:1 1 100%}
+  .punkt__foto{width:96px;margin-left:12px}
+}

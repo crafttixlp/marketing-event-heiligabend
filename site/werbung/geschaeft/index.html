@@ -48,12 +48,18 @@ a{color:#8a611a}
 @page{size:A4 landscape;margin:12mm}
 @media print{main{padding:0;max-width:none}body,.karte,.regale a{-webkit-print-color-adjust:exact;print-color-adjust:exact}.karte,.schau,.legende li{break-inside:avoid}h2{break-after:avoid}}
 
+.aufsteller-foto{margin:0 0 30px;background:var(--creme);border:1px solid var(--leinen);border-radius:12px;overflow:hidden}
+.aufsteller-foto img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.aufsteller-foto figcaption{padding:10px 16px;font-weight:600;font-size:16px}
+@media (max-width:600px){.aufsteller-foto img{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
 <main>
   <div class="kopf"><img src="../../assets/brand/signet.svg" alt="Z’sammkommen Signet"><div><p>Werbung · Im Geschäft</p><h1>Werbung im Geschäft</h1></div></div>
   <p class="lead">Ab drei Wochen vor dem Event trifft die Werbung unsere Kundinnen und Kunden dort, wo sie ohnehin einkaufen: beim Eingang, am Regal und an der Kassa. Im Budget: Regalstopper und Aufsteller € 40.</p>
+
+  <figure class="aufsteller-foto"><img src="../../fotos/geschaeft.jpg" width="1600" height="1200" alt="Geschäftseingang mit dem Kundenstopper-Aufsteller (Foto-Vorschau)"><figcaption>So sieht der Aufsteller am Eingang aus (Foto-Vorschau)</figcaption></figure>
 
   <div class="mittel">
     <a class="karte" href="aufsteller.svg"><div class="v"><img src="aufsteller.svg" alt="Kundenstopper A1"></div><div class="t"><span class="nr">1</span><h3>Kundenstopper</h3><p>Boden-Aufsteller vor dem Eingang, lädt schon am Gehsteig ein.</p><em>A1 hoch · 594 × 841 mm</em></div></a>
