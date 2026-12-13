@@ -1,0 +1,248 @@
+/* Z'sammkommen – Präsentation. Folien sind fix 1920 × 1080 px angelegt und werden als Ganzes skaliert
+   (Bildschirm: praes.js setzt --s; Druck: --s fix, 1 Folie = 1 Seite quer). Kleinste Schrift: 28 px. */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%}
+body{background:#1c140e;font-family:var(--f-text);color:var(--braun);overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--s:.5;--gold-hell:#E6B455}
+
+/* ---------- Bühne ---------- */
+.buehne{position:fixed;left:0;top:0;right:0;bottom:0}
+.folie{position:absolute;left:50%;top:50%;width:calc(1920px*var(--s));height:calc(1080px*var(--s));
+  margin-left:calc(-960px*var(--s));margin-top:calc(-540px*var(--s));overflow:hidden;display:none;
+  background:var(--creme)}
+.folie.aktiv{display:block}
+.inhalt{position:absolute;left:0;top:0;width:1920px;height:1080px;transform:scale(var(--s));transform-origin:0 0;
+  background:var(--creme);padding:84px 96px 0;font-size:34px;line-height:1.3;overflow:hidden}
+p,h1,h2,h3,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+.inhalt img{display:block}
+/* Streifen in den 4 Hoffarben + Foliennummer */
+.inhalt::before{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;
+  background:linear-gradient(90deg,var(--weizengold) 0 25%,var(--kernoelgruen) 25% 50%,var(--apfelrot) 50% 75%,var(--holzbraun) 75% 100%)}
+.inhalt::after{content:attr(data-nr) " / 12";position:absolute;right:96px;top:92px;font-size:28px;font-weight:600;color:var(--braun-weich);letter-spacing:.02em}
+.kicker{font-family:var(--f-hand);font-weight:600;font-size:50px;line-height:1;color:var(--holzbraun);margin-bottom:10px!important}
+h2{font-family:var(--f-display);font-weight:650;font-size:66px;line-height:1.1;letter-spacing:-.012em;max-width:1640px}
+.abs{position:absolute}
+b,strong{font-weight:700}
+.hand{font-family:var(--f-hand)}
+.bild{border-radius:18px;box-shadow:0 14px 40px rgba(46,33,24,.22);overflow:hidden;background:var(--leinen)}
+.bild img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- 1 Titel ---------- */
+.f-titel .inhalt{padding:0;text-align:center}
+.f-titel .inhalt::after{display:none}
+.f-titel .logo{width:860px;height:278px;overflow:hidden;margin:112px auto 0}
+.f-titel .logo img{width:100%}
+.f-titel h1{font-family:var(--f-display);font-weight:700;font-size:112px;line-height:1;letter-spacing:-.015em;margin-top:62px}
+.f-titel .unter{font-family:var(--f-hand);font-weight:600;font-size:76px;line-height:1;color:var(--holzbraun);margin-top:34px}
+.f-titel .band{position:absolute;left:0;right:0;bottom:12px;height:260px;background:var(--braun);color:var(--creme);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.f-titel .band .wann{font-family:var(--f-display);font-weight:650;font-size:50px;line-height:1.1;color:var(--gold-hell)}
+.f-titel .band .wer{font-size:36px;font-weight:400}
+.f-titel .band .wer b{font-weight:700}
+
+/* ---------- 2 Idee ---------- */
+.f-idee h2{font-size:72px;max-width:1700px}
+.f-idee .tafel{left:330px;top:300px;width:1010px}
+.f-idee .tafel img{width:100%}
+.f-idee .eck{right:96px;top:420px;width:420px;font-size:36px;line-height:1.3}
+.f-idee .eck li{padding:22px 0 22px 30px;border-left:8px solid var(--weizengold)}
+.f-idee .eck li+li{margin-top:22px}
+.f-idee .eck li:nth-child(2){border-color:var(--kernoelgruen)}
+.f-idee .eck li:nth-child(3){border-color:var(--apfelrot)}
+.f-idee .eck b{display:block;font-family:var(--f-display);font-size:40px;font-weight:650}
+.f-idee .links{left:96px;top:470px;width:250px;font-family:var(--f-hand);font-weight:600;font-size:54px;line-height:1.02;color:var(--holzbraun);transform:rotate(-5deg)}
+
+/* ---------- 3 Warum ---------- */
+.drei{display:flex;gap:44px;margin-top:84px}
+.drei>li{flex:1;background:var(--papier);border-radius:18px;padding:44px 44px 48px;border-top:14px solid var(--weizengold);box-shadow:0 8px 26px rgba(46,33,24,.1);min-height:600px}
+.drei>li:nth-child(2){border-color:var(--kernoelgruen)}
+.drei>li:nth-child(3){border-color:var(--apfelrot)}
+.drei .nr{font-family:var(--f-hand);font-weight:600;font-size:52px;line-height:1;color:var(--holzbraun)}
+.drei h3{font-family:var(--f-display);font-weight:650;font-size:54px;line-height:1.1;margin:6px 0 26px}
+.drei p{font-size:36px;line-height:1.32}
+.drei p+p{margin-top:20px}
+.drei .zitat{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:38px;line-height:1.28}
+
+/* ---------- 4 Höfe ---------- */
+.hoefe{display:flex;gap:32px;margin-top:52px}
+.hoefe>li{flex:1;min-width:0;background:var(--papier);border-radius:18px;overflow:hidden;box-shadow:0 8px 26px rgba(46,33,24,.1);display:flex;flex-direction:column;align-items:center;text-align:center;height:716px;position:relative;border-top:16px solid var(--hf)}
+.hoefe .stand{position:absolute;left:22px;top:20px;width:62px;height:62px;border-radius:50%;background:var(--hf);color:#fff;font-family:var(--f-display);font-weight:700;font-size:36px;line-height:62px}
+.hoefe .hlogo{height:196px;margin-top:34px;display:flex;align-items:center}
+.hoefe .hlogo img{height:100%;width:auto;max-width:340px}
+.hoefe .prod{height:316px;margin-top:10px}
+.hoefe .prod img{height:100%}
+.hoefe .leit{font-family:var(--f-hand);font-weight:600;font-size:36px;line-height:1;color:var(--hf);margin-top:8px}
+.hoefe .pname{font-family:var(--f-display);font-weight:650;font-size:38px;line-height:1.1;margin-top:4px}
+.hoefe .mehr{font-size:28px;color:var(--braun-weich);margin-top:6px}
+
+/* ---------- 5 Ziele ---------- */
+.ziele{display:flex;gap:40px;margin-top:84px}
+.ziele>li{flex:1;text-align:center;padding:0 10px}
+.ziele .zahl{font-family:var(--f-display);font-weight:700;font-size:250px;line-height:.95;letter-spacing:-.03em;color:var(--hf)}
+.ziele .was{font-family:var(--f-display);font-weight:650;font-size:46px;line-height:1.12;margin-top:8px}
+.ziele .wie{font-size:32px;color:var(--braun-weich);margin-top:10px}
+.nutzen{position:absolute;left:0;right:0;bottom:12px;height:232px;background:var(--braun);color:var(--creme);padding:34px 96px 0}
+.nutzen .t{font-family:var(--f-hand);font-weight:600;font-size:46px;line-height:1;color:var(--gold-hell)}
+.nutzen ul{display:flex;gap:26px;margin-top:22px!important}
+.nutzen li{flex:1;border:2px solid rgba(246,239,226,.35);border-radius:14px;padding:16px 22px;font-size:32px;line-height:1.18}
+.nutzen li b{font-family:var(--f-display);font-weight:650;font-size:38px;color:#fff;display:block}
+
+/* ---------- 6 Tag ---------- */
+.zeit{position:relative;display:flex;margin-top:64px}
+.zeit::before{content:"";position:absolute;left:0;right:0;top:25px;height:6px;border-radius:3px;background:var(--leinen)}
+.zeit>li{flex:1;position:relative;padding-right:16px}
+.zeit .pkt{display:block;width:56px;height:56px;border-radius:50%;background:var(--hf,var(--braun));border:8px solid var(--creme);position:relative}
+.zeit .pkt.zwei{background:linear-gradient(90deg,var(--holzbraun) 50%,var(--apfelrot) 50%)}
+.zeit .uhr{font-family:var(--f-display);font-weight:700;font-size:48px;line-height:1;margin-top:12px;display:block}
+.zeit .wasp{font-size:32px;line-height:1.2;margin-top:8px;display:block;font-weight:600}
+.zeit .wer{font-size:28px;line-height:1.2;color:var(--braun-weich);display:block;margin-top:2px}
+.durch{margin-top:26px!important;background:var(--leinen);border-radius:40px;padding:10px 30px;font-size:30px;display:flex;gap:18px;align-items:center}
+.durch b{font-family:var(--f-display);font-weight:650}
+.passzeile{position:absolute;left:96px;right:96px;top:610px;display:flex;gap:64px;align-items:center}
+.pass{flex:none;width:560px;height:356px;border-radius:16px;overflow:hidden;background:var(--papier);box-shadow:0 14px 40px rgba(46,33,24,.25);transform:rotate(-3deg)}
+.pass .kopf{background:var(--braun);color:var(--creme);padding:18px 30px 16px}
+.pass .kopf b{font-family:var(--f-display);font-weight:700;font-size:50px;line-height:1;display:block}
+.pass .kopf span{font-family:var(--f-hand);font-weight:600;font-size:36px;line-height:1;color:var(--gold-hell)}
+.pass .stempel{display:flex;justify-content:space-between;padding:22px 30px 0}
+.pass .stempel i{display:block;width:104px;height:104px;border-radius:50%;border:4px dashed var(--hf);position:relative}
+.pass .stempel img{position:absolute;left:14px;top:14px;width:68px;height:68px}
+.pass .stempel i.leer img{opacity:.22}
+.pass .feld{margin:22px 30px 0;border-bottom:3px solid var(--braun-weich);font-size:28px;font-weight:600;letter-spacing:.06em;line-height:1.5}
+.motor{flex:1}
+.motor .t{font-family:var(--f-hand);font-weight:600;font-size:50px;line-height:1;color:var(--holzbraun)}
+.motor ol{margin-top:14px!important}
+.motor li{display:flex;gap:22px;align-items:center;font-size:36px;line-height:1.2;padding:13px 0}
+.motor li+li{border-top:2px solid var(--leinen)}
+.motor li i{flex:none;font-style:normal;width:62px;height:62px;border-radius:50%;background:var(--hf);color:#fff;font-family:var(--f-display);font-weight:700;font-size:36px;line-height:62px;text-align:center}
+
+/* ---------- 7 Raum / 8 Warenaufbau ---------- */
+.gross{left:96px;top:316px;width:1102px;height:620px}
+.spalte{left:1256px;right:96px;top:308px}
+.schritte li{display:flex;gap:22px;align-items:flex-start;padding:17px 0;font-size:34px;line-height:1.2}
+.schritte li+li{border-top:2px solid var(--leinen)}
+.schritte i{flex:none;font-style:normal;width:60px;height:60px;border-radius:50%;background:var(--hf,var(--braun));color:#fff;font-family:var(--f-display);font-weight:700;font-size:34px;line-height:60px;text-align:center;margin-top:2px}
+.schritte b{font-family:var(--f-display);font-weight:650;font-size:36px;display:block;line-height:1.15}
+.bildtext{left:96px;top:958px;width:1102px;font-family:var(--f-hand);font-weight:600;font-size:40px;line-height:1;color:var(--holzbraun)}
+.f-raum .hoefe4{display:flex;gap:10px;margin-top:8px}
+.f-raum .hoefe4 span{width:52px;height:52px;border-radius:50%;background:var(--hf);color:#fff;font-family:var(--f-display);font-weight:700;font-size:30px;line-height:52px;text-align:center}
+
+/* ---------- 9 Werbung ---------- */
+.f-werbung h2{font-size:60px}
+.miniplakat{--u:1.1448px;left:96px;top:258px;width:calc(297*var(--u));height:calc(420*var(--u));background:var(--creme);overflow:hidden;box-shadow:0 12px 34px rgba(46,33,24,.32);outline:1px solid rgba(46,33,24,.12)}
+.miniplakat *{position:absolute;margin:0;white-space:nowrap}
+.miniplakat .ml{left:50%;top:calc(17*var(--u));width:calc(172*var(--u));height:calc(55.6*var(--u));transform:translateX(-50%);overflow:hidden}
+.miniplakat .ml img{position:static;width:100%}
+.miniplakat .mh{left:0;right:0;text-align:center;top:calc(80*var(--u));font-family:var(--f-display);font-weight:700;font-size:calc(19.5*var(--u));line-height:1;letter-spacing:-.012em}
+.miniplakat .mu{left:0;right:0;text-align:center;top:calc(104.5*var(--u));font-family:var(--f-hand);font-weight:600;font-size:calc(13*var(--u));line-height:1;color:var(--holzbraun)}
+.miniplakat .mb{left:calc(7*var(--u));top:calc(121*var(--u));width:calc(283*var(--u))}
+.miniplakat .mi{left:0;right:0;top:calc(314*var(--u));height:calc(71*var(--u));background:var(--braun);color:var(--creme)}
+.miniplakat .md{left:calc(21*var(--u));top:calc(9.5*var(--u));font-family:var(--f-display);font-weight:700;font-size:calc(17.6*var(--u));line-height:1;color:var(--gold-hell)}
+.miniplakat .mo{left:calc(21*var(--u));top:calc(31.5*var(--u));font-weight:600;font-size:calc(9.6*var(--u));line-height:1.1}
+.miniplakat .mf{left:calc(21*var(--u));top:calc(47*var(--u));background:var(--weizengold);color:var(--braun);font-family:var(--f-display);font-weight:700;line-height:1;font-size:calc(9.4*var(--u));padding:calc(2.4*var(--u)) calc(6*var(--u)) calc(3*var(--u));border-radius:calc(20*var(--u))}
+.miniplakat .mq{right:calc(21*var(--u));top:calc(7.5*var(--u));width:calc(47*var(--u));height:calc(47*var(--u));background:var(--papier);border-radius:calc(3*var(--u));padding:calc(3*var(--u))}
+.miniplakat .mq svg{position:static;width:100%;height:100%;display:block}
+.miniplakat .mq svg *{position:static}
+.miniplakat .mhf{left:0;right:0;bottom:0;height:calc(35*var(--u));background:var(--papier);display:flex;align-items:center;justify-content:space-between;padding:0 calc(24*var(--u))}
+.miniplakat .mhf img{position:static;height:calc(27*var(--u));width:auto}
+.aida{left:466px;top:258px;width:330px;height:481px;display:flex;flex-direction:column;justify-content:space-between}
+.aida li{display:flex;gap:16px;align-items:center;position:relative}
+.aida li::before{content:"";position:absolute;left:-28px;top:50%;width:28px;border-top:3px dashed var(--braun-weich)}
+.aida i{flex:none;font-style:normal;width:64px;height:64px;border-radius:50%;background:var(--hf);color:#fff;font-family:var(--f-display);font-weight:700;font-size:40px;line-height:64px;text-align:center}
+.aida span{font-size:28px;line-height:1.14}
+.aida b{font-family:var(--f-display);font-weight:650;font-size:32px;display:block}
+.mittel{left:860px;top:250px;width:590px}
+.mittel .t,.folderbox .t{font-family:var(--f-hand);font-weight:600;font-size:44px;line-height:1;color:var(--holzbraun)}
+.mittel ul{display:grid;grid-template-columns:1fr 1fr;column-gap:20px;row-gap:14px;margin-top:16px!important}
+.mittel li{display:flex;align-items:center;gap:14px;font-size:29px;font-weight:600;line-height:1.1;background:var(--papier);border-radius:14px;padding:12px 12px;height:100px;box-shadow:0 4px 14px rgba(46,33,24,.08)}
+.mittel svg{flex:none;width:58px;height:58px;stroke:var(--hf);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.folderbox{left:1490px;right:96px;top:250px}
+.folderbox .bild{margin-top:16px;width:334px;height:209px;border-radius:12px}
+.folderbox p.e{font-size:28px;line-height:1.2;margin-top:16px}
+.plan{left:96px;right:96px;top:776px;display:flex}
+.plan::before{content:"";position:absolute;left:0;right:0;top:16px;height:6px;border-radius:3px;background:var(--leinen)}
+.plan li{flex:1;position:relative;padding-right:18px}
+.plan li::before{content:"";display:block;width:38px;height:38px;border-radius:50%;background:var(--hf,var(--braun));border:6px solid var(--creme);position:relative}
+.plan b{display:block;font-family:var(--f-display);font-weight:700;font-size:32px;line-height:1.1;margin-top:6px}
+.plan span{display:block;font-size:28px;line-height:1.16;margin-top:4px}
+
+/* ---------- 10 Kosten ---------- */
+.kosten{left:96px;top:250px;width:1150px;height:770px}
+.kosten svg{width:100%;height:100%;display:block;font-family:var(--f-text)}
+.kosten text{font-size:28px;fill:var(--braun)}
+.kosten .seg{font-family:var(--f-display);font-weight:650;font-size:30px}
+.kosten .hell{fill:#fff}
+.kosten .wert{font-weight:700}
+.kosten .grp{font-family:var(--f-hand);font-weight:600;font-size:38px;fill:var(--holzbraun)}
+.selbst{left:1310px;right:96px;top:250px;height:760px;background:var(--braun);color:var(--creme);border-radius:18px;padding:36px 40px}
+.selbst .t{font-family:var(--f-display);font-weight:650;font-size:44px;line-height:1.1;color:var(--gold-hell)}
+.selbst ul{margin-top:22px!important}
+.selbst li{font-size:34px;line-height:1.2;padding:13px 0 13px 44px;position:relative}
+.selbst li+li{border-top:2px solid rgba(246,239,226,.2)}
+.selbst li::before{content:"";position:absolute;left:4px;top:25px;width:20px;height:20px;border-radius:50%;background:var(--hf)}
+.selbst .fn{position:absolute;left:40px;right:40px;bottom:30px;font-size:28px;line-height:1.2;color:#cbbfa9}
+
+/* ---------- 11 Ertrag ---------- */
+.rechnung{margin-top:70px}
+.reihe{display:flex;gap:6px}
+.reihe>div{flex:var(--w) 1 0;min-width:0}
+.erkl>div{font-size:30px;line-height:1.18;padding:0 14px 12px 4px;border-left:4px solid var(--hf)}
+.erkl>div{padding-left:16px}
+.erkl b{font-family:var(--f-display);font-weight:650;font-size:36px;display:block}
+.balken>div{height:124px;background:var(--hf);color:var(--tx,#fff);font-family:var(--f-display);font-weight:700;font-size:54px;line-height:124px;padding-left:22px;border-radius:6px;white-space:nowrap}
+.balken.b2{margin-top:6px}
+.balken.b2>div{height:176px;line-height:1.05;display:flex;flex-direction:column;justify-content:center}
+.balken.b2 small{font-family:var(--f-text);font-weight:600;font-size:30px;line-height:1.2}
+.balken.b2 .gew{font-size:84px}
+.summe{display:flex;justify-content:space-between;align-items:baseline;margin:34px 0 14px;font-family:var(--f-hand);font-weight:600;font-size:46px;line-height:1;color:var(--holzbraun)}
+.summe.s1{margin-top:0!important}
+.dazu{position:absolute;left:0;right:0;bottom:12px;height:196px;background:var(--braun);color:var(--creme);padding:30px 96px 0;display:flex;gap:44px;align-items:flex-start}
+.dazu .t{font-family:var(--f-hand);font-weight:600;font-size:50px;line-height:1.1;color:var(--gold-hell);flex:none}
+.dazu p{font-size:34px;line-height:1.22}
+.dazu b{font-family:var(--f-display);font-weight:650;color:#fff}
+.dazu .fn{font-size:28px;color:#cbbfa9;margin-top:8px}
+
+/* ---------- 12 Schluss ---------- */
+.f-schluss .inhalt{background:var(--braun);color:var(--creme);text-align:center;padding-top:150px}
+.f-schluss .inhalt::after{color:#cbbfa9}
+.kosten .name{font-weight:600}
+.f-schluss .logo{width:470px;margin:0 auto}
+.f-schluss .logo img{width:100%}
+.f-schluss h2{font-size:168px;font-style:italic;font-weight:600;line-height:1;margin:60px auto 0;max-width:none;color:#fff}
+.f-schluss .unter{font-family:var(--f-hand);font-weight:600;font-size:64px;line-height:1;color:var(--gold-hell);margin-top:36px}
+.f-schluss .knoepfe{display:flex;gap:36px;justify-content:center;margin-top:76px}
+.f-schluss a{font-family:var(--f-display);font-weight:650;font-size:44px;line-height:1;text-decoration:none;border-radius:60px;padding:30px 54px 32px;display:inline-block}
+.f-schluss a.haupt{background:var(--weizengold);color:var(--braun)}
+.f-schluss a.neben{color:var(--creme);border:3px solid rgba(246,239,226,.55);padding:27px 50px 29px}
+.f-schluss a:hover,.f-schluss a:focus{filter:brightness(1.12);outline:none}
+.f-schluss .wer{font-size:34px;margin-top:58px;color:#cbbfa9}
+
+/* ---------- Bedienleiste ---------- */
+.leiste{position:fixed;right:14px;bottom:14px;z-index:20;display:flex;gap:6px;align-items:center;background:rgba(46,33,24,.82);border-radius:30px;padding:6px 8px;opacity:.28;transition:opacity .2s;font-family:var(--f-text)}
+.leiste:hover,.leiste:focus-within,body.uebersicht .leiste{opacity:1}
+.leiste button{font:600 16px/1 var(--f-text);color:#F6EFE2;background:transparent;border:1px solid rgba(246,239,226,.4);border-radius:20px;height:36px;min-width:36px;padding:0 12px;cursor:pointer}
+.leiste button:hover,.leiste button:focus{background:#C8922E;color:#2E2118;border-color:#C8922E;outline:none}
+.leiste .zaehler{color:#F6EFE2;font:600 16px/1 var(--f-text);padding:0 8px;min-width:64px;text-align:center}
+.balkenfort{position:fixed;left:0;bottom:0;height:4px;background:#C8922E;z-index:19;width:0;transition:width .25s}
+
+/* ---------- Folienübersicht ---------- */
+body.uebersicht{overflow:auto}
+body.uebersicht .buehne{position:static;display:grid;grid-template-columns:repeat(4,calc(1920px*var(--su)));gap:24px;justify-content:center;padding:28px 0 90px}
+body.uebersicht .folie{position:relative;left:auto;top:auto;margin:0;display:block;--s:var(--su);cursor:pointer;border-radius:6px;outline:3px solid transparent;outline-offset:4px}
+body.uebersicht .folie.aktiv{outline-color:#C8922E}
+body.uebersicht .folie:hover{outline-color:#E6B455}
+body.uebersicht .folie a{pointer-events:none}
+body.uebersicht .balkenfort{display:none}
+
+/* ---------- Druck: jede Folie eine Seite quer (Handout / „Als PDF drucken“) ---------- */
+@page{size:338.67mm 190.5mm;margin:0}
+@media print{
+  html,body{height:auto;overflow:visible;background:none}
+  .leiste,.balkenfort{display:none!important}
+  .buehne,body.uebersicht .buehne{position:static;display:block;padding:0}
+  .folie,body.uebersicht .folie{--s:.666667;display:block;position:relative;left:auto;top:auto;margin:0;width:338.67mm;height:190.4mm;
+    border-radius:0;outline:none;contain:paint;break-after:page;page-break-after:always;break-inside:avoid;page-break-inside:avoid}
+  .folie:last-child{break-after:auto;page-break-after:auto}
+  /* zoom statt transform: sonst verkleinert der Browser die Seite wegen der 1920 px breiten Layoutbox */
+  .inhalt{transform:none;zoom:.666667}
+  .bild,.pass,.miniplakat{box-shadow:none}
+}

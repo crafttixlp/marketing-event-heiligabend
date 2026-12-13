@@ -1,0 +1,99 @@
+/* Abgabe-/Bewertungsseite Z'sammkommen */
+:root{--breite:1160px;--rand:clamp(16px,4vw,36px);--linie:rgba(46,33,24,.16);--gold-dunkel:#8C5F12;--schatten:0 1px 2px rgba(46,33,24,.06),0 12px 28px -14px rgba(46,33,24,.28)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--creme);color:var(--braun);font:17px/1.55 var(--f-text);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--f-display);line-height:1.12;letter-spacing:-.01em}
+.rahmen{max-width:calc(var(--breite) + 2*var(--rand));margin:0 auto;padding:0 var(--rand)}
+:focus-visible{outline:3px solid var(--gold-dunkel);outline-offset:3px;border-radius:4px}
+.kopf{background:var(--papier);border-bottom:1px solid var(--linie);padding:36px 0 34px}
+.kopf .rahmen{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:20px 40px;align-items:center}
+.kopf__logo{width:100%}
+.kopf h1{font-size:clamp(30px,4.4vw,50px);font-weight:700}
+.kopf__autoren{margin:10px 0 12px;font-weight:600;color:var(--gold-dunkel);letter-spacing:.02em}
+.vorspann{color:var(--braun-weich);font-size:clamp(17px,1.6vw,20px);max-width:36em}
+.grossknoepfe{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px}
+.gk{display:flex;flex-direction:column;justify-content:center;min-height:96px;padding:16px 24px;border-radius:16px;text-decoration:none;color:var(--creme);box-shadow:inset 0 -3px 0 rgba(46,33,24,.25);transition:transform .15s}
+.gk:hover{transform:translateY(-3px)}
+.gk span{font:700 clamp(22px,2.6vw,30px) var(--f-display)}
+.gk small{font-size:15px;opacity:.9}
+.gk--rot{background:var(--apfelrot)}.gk--gruen{background:var(--kernoelgruen)}.gk--gold{background:#8C5F12}
+.sprungnav{display:flex;flex-wrap:wrap;gap:8px;padding-top:18px;padding-bottom:6px}
+.sprungnav a{padding:6px 14px;border:1px solid var(--linie);border-radius:999px;background:var(--papier);text-decoration:none;font-size:15px;font-weight:600}
+.sprungnav a:hover{background:#fff}
+section{padding:40px 0 8px}
+.dach{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-dunkel);margin-bottom:8px}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:700;margin-bottom:16px}
+.intro{color:var(--braun-weich);margin-bottom:18px;max-width:42em}
+.liste{width:100%;border-collapse:separate;border-spacing:0;background:var(--papier);border:1px solid var(--linie);border-radius:14px;overflow:hidden;box-shadow:var(--schatten)}
+.liste th,.liste td{padding:14px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--linie)}
+.liste tbody tr:last-child>*{border-bottom:0}
+.liste thead th{background:var(--braun);color:var(--creme);font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.liste tbody th{font:700 18px/1.25 var(--f-display);width:22%}
+.liste tbody tr:nth-child(even){background:rgba(233,223,203,.35)}
+.nr{display:inline-grid;place-items:center;width:28px;height:28px;margin-right:6px;border-radius:50%;background:var(--weizengold);color:var(--braun);font:700 14px var(--f-text)}
+.liste td:nth-child(2){width:50%}
+.links a,.btn{display:inline-block;margin:0 6px 6px 0;padding:5px 12px;border-radius:999px;background:#fff;border:1.5px solid var(--braun);color:var(--braun);font-size:14.5px;font-weight:600;text-decoration:none}
+.links a:hover,.btn:hover{background:var(--braun);color:var(--creme)}
+.kartenraster{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.kartenraster--5{grid-template-columns:repeat(6,1fr)}
+.kartenraster--5 .karte{grid-column:span 2}
+.kartenraster--5 .karte:nth-child(n+4){grid-column:span 3}
+.karte{display:flex;flex-direction:column;background:var(--papier);border:1px solid var(--linie);border-radius:16px;overflow:hidden;box-shadow:var(--schatten)}
+.karte__bild{aspect-ratio:16/10;background:var(--leinen);overflow:hidden}
+.karte__bild img{width:100%;height:100%;object-fit:cover}
+.karte__bild--zahl{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--kernoelgruen);color:var(--creme)}
+.karte__bild--zahl b{font:700 clamp(36px,5vw,52px) var(--f-display)}
+.karte__bild--zahl span{font:600 28px var(--f-hand)}
+.karte__text{padding:16px 18px 12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.karte h3{font-size:22px}
+.hinweis{font-size:14.5px;background:#F5E6C4;border-left:4px solid var(--weizengold);padding:6px 10px;border-radius:4px}
+.karte__links{margin-top:auto;padding-top:6px}
+.hofraster{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.hof{--hof:var(--weizengold);background:var(--papier);border-radius:16px;overflow:hidden;border:1px solid var(--linie);box-shadow:var(--schatten)}
+.hof--gold{--hof:#C8922E}.hof--gruen{--hof:#2F4A2B}.hof--rot{--hof:#A8322B}.hof--braun{--hof:#6B4428}
+.hof__kopf{background:var(--hof);color:#F6EFE2;padding:18px 22px;display:flex;align-items:center;gap:18px}
+.hof--gold .hof__kopf{color:#2E2118}
+.hof__kopf img{height:96px;width:auto;max-width:170px;flex:none}.hof__kopf{min-height:126px}
+.hof__kopf p{font:600 14px var(--f-text);letter-spacing:.1em;text-transform:uppercase}
+.hof__text{padding:16px 22px 14px;border-top:6px solid rgba(0,0,0,.0)}
+.hof__links{margin-bottom:10px}
+.hof .btn{border-color:var(--hof);color:var(--hof)}
+.hof--gold .btn{color:#6F4A0C;border-color:#8C5F12}
+.hof .btn:hover{background:var(--hof);color:#F6EFE2}
+.hof--gold .btn:hover{background:#C8922E;color:#2E2118}
+.hof h3{font-size:16px;margin-bottom:6px;color:var(--braun-weich)}
+.hof ol{padding-left:0;counter-reset:p;columns:1}
+.hof li{counter-increment:p;padding:5px 0;border-bottom:1px dotted var(--linie)}
+.hof li::before{content:counter(p) ". ";color:var(--braun-weich)}
+.hof li a{font-weight:600}
+.kachel{display:flex;flex-direction:column;gap:6px;padding:18px 20px;background:var(--papier);border:1px solid var(--linie);border-left:6px solid var(--weizengold);border-radius:12px;text-decoration:none;box-shadow:var(--schatten);transition:transform .15s}
+.kachel:hover{transform:translateY(-2px);background:#fff}
+.kachel h3{font-size:20px}.kachel p{color:var(--braun-weich);font-size:15.5px}
+.kachel span{margin-top:auto;font-weight:700;font-size:14.5px;color:var(--gold-dunkel)}
+.raum{display:grid;grid-template-columns:3fr 2fr;gap:20px;align-items:start}
+.raum figure{margin:0;background:var(--papier);border:1px solid var(--linie);border-radius:16px;padding:12px;box-shadow:var(--schatten)}
+.raum figcaption{font-size:14.5px;color:var(--braun-weich);padding:8px 6px 2px}
+.raum__links{display:grid;gap:16px}
+.galtitel{font-size:22px;margin:30px 0 12px}
+.galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.galerie a{display:block;text-decoration:none;background:var(--papier);border:1px solid var(--linie);border-radius:10px;overflow:hidden}
+.galerie img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.galerie span{display:block;padding:6px 10px;font-size:14.5px;font-weight:600}
+.galerie a:hover{box-shadow:var(--schatten)}
+.fuss{margin-top:48px;background:var(--braun);color:var(--creme);padding:26px 0;font-size:15px}
+.fuss p+p{margin-top:6px;opacity:.8}
+@media(max-width:900px){.kartenraster--5{grid-template-columns:repeat(2,1fr)}.kartenraster--5 .karte,.kartenraster--5 .karte:nth-child(n+4){grid-column:auto}.hofraster,.raum{grid-template-columns:1fr}}
+@media(max-width:720px){
+.kopf .rahmen{grid-template-columns:1fr}.kopf__logo{max-width:240px}.grossknoepfe{grid-template-columns:1fr}
+.liste,.liste tbody,.liste tr,.liste th,.liste td{display:block;width:auto}
+.liste thead{display:none}
+.liste tbody tr{border-bottom:1px solid var(--linie);padding:10px 0}
+.liste tbody th,.liste td:nth-child(2){width:auto}
+.liste th,.liste td{border:0;padding:6px 16px}
+.kartenraster--5{grid-template-columns:1fr}}
+@media(max-width:480px){.hof__kopf{flex-direction:column;align-items:flex-start}}
+@media print{body{background:#fff;font-size:12pt}.sprungnav,.grossknoepfe{display:none}.kopf{padding:10pt 0}section{break-inside:auto;padding-top:16pt}.karte,.hof,.kachel,.liste tr{break-inside:avoid;box-shadow:none}.liste{box-shadow:none}.fuss{background:none;color:#000;border-top:1px solid #000}.hof__kopf{-webkit-print-color-adjust:exact;print-color-adjust:exact}.galerie{grid-template-columns:repeat(4,1fr)}a{text-decoration:none}}
