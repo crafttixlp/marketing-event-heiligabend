@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Kernhof Sulmtal Signet"><title>Kernhof Sulmtal</title><g><g transform="translate(100 100) scale(1) translate(-100 -100)">
+<clipPath id="k"><circle cx="100" cy="100" r="85"/></clipPath>
+<circle cx="100" cy="100" r="96" fill="#2F4A2B"/>
+<circle cx="100" cy="100" r="87.5" fill="none" stroke="#F6EFE2" stroke-width="2.4"/>
+<g clip-path="url(#k)" fill="#F6EFE2">
+<path d="M0,152C36,135 70,133 104,146C136,158 168,154 200,140V163C170,174 140,176 108,166C72,155 38,158 0,172Z"/>
+<path d="M0,184C40,170 76,170 112,179C144,187 172,186 200,177V200H0Z"/>
+</g>
+<g transform="translate(100 80) scale(1.12)"><path fill="#F6EFE2" d="M0,-49C10,-37 29,-12 29,13C29,33 16,46 0,46C-16,46 -29,33 -29,13C-29,-12 -10,-37 0,-49Z"/>
+<path fill="none" stroke="#2F4A2B" stroke-width="2.6" transform="translate(0 1.5) scale(.79)" d="M0,-49C10,-37 29,-12 29,13C29,33 16,46 0,46C-16,46 -29,33 -29,13C-29,-12 -10,-37 0,-49Z"/>
+<path fill="#D4912F" transform="translate(0 13)" d="M0,-24C7,-12 13,-3 13,6A13,13 0 0 1 -13,6C-13,-3 -7,-12 0,-24Z"/></g>
+</g></g></svg>

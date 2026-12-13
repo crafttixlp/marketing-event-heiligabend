@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Almgrund Signet">
+<title>Almgrund – Signet</title>
+<polygon points="100,10 190,100 100,190 10,100" fill="#6B4428" stroke="#6B4428" stroke-width="12" stroke-linejoin="round"/>
+<polygon points="100,20.5 179.5,100 100,179.5 20.5,100" fill="none" stroke="#F6EFE2" stroke-width="2.8" stroke-linejoin="round"/>
+<clipPath id="ka"><polygon points="100,30.5 169.5,100 100,169.5 30.5,100"/></clipPath>
+<path d="M98,73 L117.5,65.1 A21,21 0 1 1 102.4,52.5 Z M102.2,68.0 L106.5,47.5 A21,21 0 0 1 121.6,60.2 Z" fill="#E3B23C" stroke="#E3B23C" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="88" cy="70" r="4" fill="#6B4428"/><circle cx="98" cy="86" r="3" fill="#6B4428"/><circle cx="110" cy="80" r="2.4" fill="#6B4428"/>
+<g clip-path="url(#ka)"><path d="M24,121 L68,91 L95,117 L129,80 L176,127 L100,203 Z" fill="#F6EFE2"/><path d="M129,80 L135,101 L126,110 L136,134 L176,127Z" fill="#CDBBA6"/><path d="M68,91 L73,107 L67,115 L80,133 L95,117Z" fill="#CDBBA6"/></g>
+<path d="M85,146 L100,134 L115,146 L111.5,146 L111.5,157 L88.5,157 L88.5,146Z" fill="#6B4428"/><path d="M97,157 V149.5 H103 V157Z" fill="#F6EFE2"/>
+</svg>

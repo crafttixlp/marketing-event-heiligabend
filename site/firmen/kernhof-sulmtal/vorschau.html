@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kernhof Sulmtal – Logo-Vorschau</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papier);color:var(--braun);font-family:var(--f-text);line-height:1.45}
+  main{max-width:1080px;margin:0 auto;padding:40px 28px 56px}
+  h1{font-family:var(--f-display);font-weight:600;font-size:34px;margin:0 0 4px;color:var(--kernoelgruen)}
+  .lead{margin:0 0 30px;color:var(--braun-weich);max-width:62ch}
+  h2{font-family:var(--f-display);font-weight:600;font-size:20px;margin:34px 0 12px}
+  .reihe{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  figure{margin:0}
+  .feld{border-radius:10px;height:300px;display:flex;align-items:center;justify-content:center;padding:28px;border:1px solid var(--leinen)}
+  .feld img{max-width:100%;max-height:100%;display:block}
+  .creme{background:var(--creme)} .braun{background:var(--braun);border-color:var(--braun)} .gruen{background:var(--kernoelgruen);border-color:var(--kernoelgruen)}
+  figcaption{font-size:14px;color:var(--braun-weich);margin-top:8px}
+  .klein{display:flex;gap:34px;align-items:flex-end;flex-wrap:wrap;background:var(--creme);border:1px solid var(--leinen);border-radius:10px;padding:26px 28px}
+  .klein div{text-align:center;font-size:13px;color:var(--braun-weich)}
+  .klein img{display:block;margin:0 auto 8px}
+  .farben{display:flex;gap:14px;flex-wrap:wrap}
+  .farben span{display:flex;align-items:center;gap:8px;font-size:14px}
+  .farben i{width:26px;height:26px;border-radius:50%;border:1px solid var(--leinen)}
+  @media (max-width:760px){.reihe{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Kernhof Sulmtal</h1>
+  <p class="lead">Logo-Vorschau des steirischen Kürbishofs: Siegel mit Kürbiskern, Öltropfen und den Hügeln des Sulmtals. Drei Varianten auf den drei Grundflächen.</p>
+
+  <h2>Hauptlogo</h2>
+  <div class="reihe">
+    <figure><div class="feld creme"><img src="logo.svg" alt="Kernhof Sulmtal Logo auf Creme"></div><figcaption>logo.svg auf Creme</figcaption></figure>
+    <figure><div class="feld braun"><img src="logo-negativ.svg" alt="Kernhof Sulmtal Logo negativ auf Dunkelbraun"></div><figcaption>logo-negativ.svg auf Dunkelbraun</figcaption></figure>
+    <figure><div class="feld gruen"><img src="logo-negativ.svg" alt="Kernhof Sulmtal Logo negativ auf Kernölgrün"></div><figcaption>logo-negativ.svg auf Kernölgrün</figcaption></figure>
+  </div>
+
+  <h2>Signet</h2>
+  <div class="reihe">
+    <figure><div class="feld creme"><img src="signet.svg" alt="Signet auf Creme" style="width:190px"></div><figcaption>signet.svg auf Creme</figcaption></figure>
+    <figure><div class="feld braun"><img src="signet.svg" alt="Signet auf Dunkelbraun" style="width:190px"></div><figcaption>signet.svg auf Dunkelbraun</figcaption></figure>
+    <figure><div class="feld gruen"><img src="logo-negativ.svg" alt="Negativ-Variante auf Kernölgrün" style="width:230px"></div><figcaption>Auf Kernölgrün immer die Negativ-Variante verwenden</figcaption></figure>
+  </div>
+
+  <h2>Kleine Größen</h2>
+  <div class="klein">
+    <div><img src="signet.svg" alt="" style="width:20mm">Signet 20 mm (Etikett)</div>
+    <div><img src="signet.svg" alt="" style="width:12mm">12 mm</div>
+    <div><img src="logo.svg" alt="" style="width:120px">Logo 120 px</div>
+    <div><img src="logo.svg" alt="" style="width:200px">Logo 200 px</div>
+  </div>
+
+  <h2>Farben</h2>
+  <div class="farben">
+    <span><i style="background:#2F4A2B"></i>Kernölgrün #2F4A2B</span>
+    <span><i style="background:#F6EFE2"></i>Creme #F6EFE2</span>
+    <span><i style="background:#D4912F"></i>Kürbisgold #D4912F (nur Tropfen und Linie)</span>
+  </div>
+</main>
+</body>
+</html>

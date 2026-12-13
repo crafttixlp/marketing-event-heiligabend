@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obsthof Apfelleiten – Logo-Vorschau</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papier);color:var(--braun);font-family:var(--f-text);line-height:1.45}
+  main{max-width:1080px;margin:0 auto;padding:40px 28px 56px}
+  h1{font-family:var(--f-display);font-weight:600;font-size:34px;margin:0 0 4px}
+  h2{font-family:var(--f-display);font-weight:600;font-size:21px;margin:40px 0 14px}
+  p.lead{margin:0;color:var(--braun-weich);max-width:62ch}
+  .hand{font-family:var(--f-hand);font-size:24px;color:var(--apfelrot)}
+  .reihe{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .feld{border-radius:10px;padding:30px 20px 14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;min-height:300px}
+  .feld img{display:block;width:100%;max-width:250px;height:auto;margin:auto}
+  .feld.klein img{max-width:130px}
+  .feld span{font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-top:16px;opacity:.75}
+  .creme{background:var(--creme);border:1px solid var(--leinen)}
+  .dunkel{background:var(--braun);color:var(--creme)}
+  .rot{background:var(--apfelrot);color:var(--creme)}
+  .groessen{display:flex;align-items:flex-end;gap:36px;flex-wrap:wrap;background:var(--creme);border:1px solid var(--leinen);border-radius:10px;padding:26px}
+  .groessen figure{margin:0;text-align:center;font-size:13px;color:var(--braun-weich)}
+  .groessen img{display:block;margin:0 auto 8px}
+  .farben{display:flex;gap:14px;flex-wrap:wrap}
+  .farben div{width:150px;font-size:13px}
+  .farben i{display:block;height:54px;border-radius:8px;margin-bottom:6px;border:1px solid var(--leinen)}
+  @media (max-width:760px){.reihe{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Obsthof Apfelleiten</h1>
+  <p class="lead">Logo-Vorschau: Hauptlogo, Negativ-Variante und Signet auf den drei Markengründen. <span class="hand">Der Apfel trägt den Hang in sich.</span></p>
+
+  <h2>Hauptlogo</h2>
+  <div class="reihe">
+    <div class="feld creme"><img src="logo.svg" alt="Obsthof Apfelleiten, Hauptlogo"><span>logo.svg · Creme</span></div>
+    <div class="feld dunkel"><img src="logo-negativ.svg" alt="Obsthof Apfelleiten, Negativlogo"><span>logo-negativ.svg · Dunkelbraun</span></div>
+    <div class="feld rot"><img src="logo-negativ.svg" alt="Obsthof Apfelleiten, Negativlogo"><span>logo-negativ.svg · Apfelrot</span></div>
+  </div>
+
+  <h2>Signet (Etiketten-Stempel)</h2>
+  <div class="reihe">
+    <div class="feld klein creme"><img src="signet.svg" alt="Signet"><span>signet.svg · Creme</span></div>
+    <div class="feld klein dunkel"><img src="signet-negativ.svg" alt="Signet negativ"><span>signet-negativ.svg · Dunkelbraun</span></div>
+    <div class="feld klein rot"><img src="signet-negativ.svg" alt="Signet negativ"><span>signet-negativ.svg · Apfelrot</span></div>
+  </div>
+
+  <h2>Größentest</h2>
+  <div class="groessen">
+    <figure><img src="logo.svg" alt="" style="width:240px">240 px</figure>
+    <figure><img src="logo.svg" alt="" style="width:120px">120 px</figure>
+    <figure><img src="signet.svg" alt="" style="width:20mm">Signet 20 mm</figure>
+    <figure><img src="signet.svg" alt="" style="width:10mm">10 mm</figure>
+    <figure><img src="signet.svg" alt="" style="width:24px">24 px</figure>
+  </div>
+
+  <h2>Farben</h2>
+  <div class="farben">
+    <div><i style="background:#A8322B"></i>Apfelrot #A8322B</div>
+    <div><i style="background:#F6EFE2"></i>Creme #F6EFE2</div>
+    <div><i style="background:#2E2118"></i>Dunkelbraun #2E2118</div>
+    <div><i style="background:#5E7A34"></i>Blattgrün #5E7A34 (Akzent)</div>
+  </div>
+</main>
+</body>
+</html>

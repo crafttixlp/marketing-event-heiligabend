@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Z’sammkommen Signet">
+<title>Z’sammkommen – Signet</title>
+<path d="M22.38 80.65 A80 80 0 0 1 80.65 22.38" fill="none" stroke="#C8922E" stroke-width="19" stroke-linecap="round"/>
+<path d="M119.35 22.38 A80 80 0 0 1 177.62 80.65" fill="none" stroke="#2F4A2B" stroke-width="19" stroke-linecap="round"/>
+<path d="M177.62 119.35 A80 80 0 0 1 119.35 177.62" fill="none" stroke="#A8322B" stroke-width="19" stroke-linecap="round"/>
+<path d="M80.65 177.62 A80 80 0 0 1 22.38 119.35" fill="none" stroke="#6B4428" stroke-width="19" stroke-linecap="round"/>
+<path fill-rule="evenodd" fill="#2E2118" d="M49 100a51 51 0 1 1 102 0a51 51 0 1 1 -102 0Z M64.5 100a35.5 35.5 0 1 1 71 0a35.5 35.5 0 1 1 -71 0Z M70 100a30 30 0 1 1 60 0a30 30 0 1 1 -60 0Z"/>
+</svg>
