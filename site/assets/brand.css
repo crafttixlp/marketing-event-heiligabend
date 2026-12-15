@@ -1,0 +1,13 @@
+/* Z'sammkommen – gemeinsame Design-Tokens. Schriften: assets/fonts.css (eingebettet, offline). */
+:root{
+  --creme:#F6EFE2; --papier:#FBF7EE; --leinen:#E9DFCB;
+  --braun:#2E2118;        /* Text / Dunkel */
+  --braun-weich:#5A4636;  /* Sekundaertext */
+  --weizengold:#C8922E;   /* Backhof Kornblum */
+  --kernoelgruen:#2F4A2B; /* Kernhof Sulmtal */
+  --apfelrot:#A8322B;     /* Obsthof Apfelleiten */
+  --holzbraun:#6B4428;    /* Almgrund Hofkaeserei & Selcherei */
+  --f-display:'Fraunces',Georgia,serif;      /* Namen, Ueberschriften */
+  --f-hand:'Caveat','Segoe Script',cursive;  /* Akzente, Slogan-Zusaetze */
+  --f-text:'Source Sans 3','Segoe UI',Arial,sans-serif; /* Fliesstext, Infos */
+}

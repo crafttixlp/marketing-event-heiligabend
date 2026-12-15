@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z’sammkommen – Angebotsplakat Jausenpaket A3</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<link rel="stylesheet" href="plakate.css">
+<style>
+
+  .blatt{background:var(--kernoelgruen);color:var(--creme)}
+  .logo-kurz{left:50%;top:calc(14*var(--u));width:calc(92*var(--u));height:calc(29.7*var(--u));transform:translateX(-50%)}
+  .vor{top:calc(53*var(--u));font-family:var(--f-hand);font-weight:600;font-size:calc(14*var(--u));line-height:1;color:#E6B455}
+  h1{top:calc(68*var(--u));font-family:var(--f-display);font-weight:700;font-size:calc(33*var(--u));line-height:.98;letter-spacing:-.015em}
+  h1 span{display:block}
+  .bild{left:calc(28*var(--u));top:calc(139*var(--u));width:calc(241*var(--u));height:calc(170*var(--u));border-radius:calc(5*var(--u));overflow:hidden;border:calc(1.6*var(--u)) solid var(--creme);box-shadow:0 calc(2.5*var(--u)) calc(7*var(--u)) rgba(0,0,0,.35)}
+  .bild img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  .preis{left:calc(204*var(--u));top:calc(219*var(--u));width:calc(84*var(--u));height:calc(84*var(--u));border-radius:50%;background:var(--apfelrot);border:calc(1.2*var(--u)) solid var(--creme);color:var(--papier);transform:rotate(-8deg);text-align:center;box-shadow:0 calc(1.2*var(--u)) 0 rgba(0,0,0,.25)}
+  .preis small{display:block;font-family:var(--f-hand);font-weight:600;font-size:calc(11*var(--u));line-height:1;margin-top:calc(13*var(--u))}
+  .preis b{display:block;font-family:var(--f-display);font-weight:700;font-size:calc(27*var(--u));line-height:1;letter-spacing:-.02em;white-space:nowrap;margin-top:calc(1*var(--u))}
+  .preis em{display:block;font-style:normal;font-weight:600;font-size:calc(5*var(--u));letter-spacing:.08em;text-transform:uppercase;margin-top:calc(3.5*var(--u))}
+  .drin{top:calc(318*var(--u));font-family:var(--f-display);font-weight:600;font-size:calc(11.6*var(--u));line-height:1}
+  .drin i{font-style:normal;display:inline-block;width:calc(2.6*var(--u));height:calc(2.6*var(--u));border-radius:50%;margin:0 calc(3.2*var(--u));vertical-align:middle;background:#E6B455}
+  .unten{left:0;right:0;top:calc(340*var(--u));bottom:0;background:var(--creme);color:var(--braun)}
+  .nur{top:calc(9*var(--u));font-family:var(--f-display);font-weight:700;font-size:calc(25*var(--u));line-height:1;color:var(--apfelrot);letter-spacing:-.012em}
+  .wo{top:calc(38.5*var(--u));font-weight:600;font-size:calc(7.6*var(--u));line-height:1}
+  .hol{top:calc(51*var(--u));left:calc(22*var(--u));right:calc(22*var(--u));display:flex;justify-content:center;gap:calc(5*var(--u))}
+  .hol span{display:block;background:var(--papier);border:calc(.5*var(--u)) solid var(--holzbraun);border-radius:calc(3*var(--u));padding:calc(2.2*var(--u)) calc(5*var(--u)) calc(2.6*var(--u));font-size:calc(6.4*var(--u));line-height:1.15;white-space:nowrap}
+  .hol b{font-family:var(--f-display);font-weight:700;color:var(--holzbraun)}
+  .fuss{bottom:calc(4.5*var(--u));font-size:calc(3.9*var(--u));letter-spacing:.03em;color:var(--braun-weich)}
+
+</style>
+</head>
+<body>
+<!-- Angebotsplakat „Allerheiligen-Jausenpaket“ A3 hoch (297 × 420 mm). Drucken: A3, Hochformat, Ränder „keine“, Hintergrundgrafiken an. -->
+<main class="blatt">
+  <div class="abs logo-kurz"><img src="../../assets/brand/logo-negativ.svg" alt="Z’sammkommen"></div>
+  <p class="abs mitte vor nw">Unser Messe-Angebot</p>
+  <h1 class="abs mitte nw"><span>Allerheiligen-</span><span>Jausenpaket</span></h1>
+
+  <div class="abs bild"><img src="../../fotos/jausenpaket.jpg" alt="Geschenkkorb mit Striezel, Speck, Käse, Kernöl und Most auf einem Holztisch"></div>
+  <div class="abs preis"><small>nur</small><b>€ 39,–</b><em>im Holzkorb</em></div>
+
+  <p class="abs mitte drin nw">Striezel<i></i>Speck<i></i>Käse<i></i>Kernöl<i></i>Most</p>
+
+  <div class="abs unten">
+    <p class="abs mitte nur nw">Nur am 23. Oktober</p>
+    <p class="abs mitte wo nw">Genuss-Messe Z’sammkommen · 10–17 Uhr · Seifenfabrik Graz</p>
+    <p class="abs hol"><span><b>Vorbestellen</b> am Messetag bei der Kassa</span><span><b>Abholen</b> am 29. und 30. Oktober im Geschäft</span></p>
+    <p class="abs mitte fuss nw">Solange der Vorrat reicht · Most ab 16 Jahren, auf Wunsch mit naturtrübem Apfelsaft</p>
+  </div>
+</main>
+</body>
+</html>

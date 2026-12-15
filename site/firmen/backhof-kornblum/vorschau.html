@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backhof Kornblum – Logo-Vorschau</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body{margin:0;background:var(--papier);color:var(--braun);font-family:var(--f-text);line-height:1.5}
+  main{max-width:1080px;margin:0 auto;padding:40px 24px 64px}
+  h1{font-family:var(--f-display);font-weight:600;font-size:34px;margin:0 0 4px}
+  .lead{margin:0 0 32px;color:var(--braun-weich)}
+  .lead em{font-family:var(--f-hand);font-style:normal;font-size:1.3em;color:var(--weizengold)}
+  h2{font-family:var(--f-display);font-weight:600;font-size:20px;margin:36px 0 12px}
+  .reihe{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  figure{margin:0;border-radius:6px;padding:28px 20px 14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;min-height:250px}
+  figure img{display:block;max-width:100%}
+  figcaption{font-size:13px;letter-spacing:.04em;margin-top:16px;opacity:.8}
+  .creme{background:var(--creme);border:1px solid var(--leinen)}
+  .dunkel{background:var(--braun);color:var(--creme)}
+  .gold{background:var(--weizengold);color:var(--braun)}
+  .klein{display:flex;gap:28px;align-items:flex-end;justify-content:center;flex:1}
+  .mm{width:20mm;height:20mm}
+  @media (max-width:760px){.reihe{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Backhof Kornblum</h1>
+  <p class="lead">Logo-Varianten der Bäckerei – <em>Steirische Backtradition</em>. Weizengold #C8922E, Dunkelbraun #2E2118, Creme #F6EFE2.</p>
+
+  <h2>Hauptlogo</h2>
+  <div class="reihe">
+    <figure class="creme"><img src="logo.svg" width="260" alt="Backhof Kornblum, Logo für hellen Grund"><figcaption>logo.svg · Creme</figcaption></figure>
+    <figure class="dunkel"><img src="logo-negativ.svg" width="260" alt="Backhof Kornblum, Negativ-Logo"><figcaption>logo-negativ.svg · Dunkelbraun</figcaption></figure>
+    <figure class="gold"><img src="logo-negativ.svg" width="260" alt="Backhof Kornblum, Negativ-Logo"><figcaption>logo-negativ.svg · Weizengold</figcaption></figure>
+  </div>
+
+  <h2>Signet (Stempel)</h2>
+  <div class="reihe">
+    <figure class="creme"><img src="signet.svg" width="170" alt="Signet"><figcaption>signet.svg · Creme</figcaption></figure>
+    <figure class="dunkel"><img src="signet.svg" width="170" alt="Signet"><figcaption>signet.svg · Dunkelbraun</figcaption></figure>
+    <figure class="gold"><img src="signet-negativ.svg" width="170" alt="Signet negativ"><figcaption>signet-negativ.svg · Weizengold</figcaption></figure>
+  </div>
+
+  <h2>Kleine Größen (Logo 120 px breit · Signet 20 mm)</h2>
+  <div class="reihe">
+    <figure class="creme"><div class="klein"><img src="logo.svg" width="120" alt=""><img class="mm" src="signet.svg" alt=""></div><figcaption>Creme</figcaption></figure>
+    <figure class="dunkel"><div class="klein"><img src="logo-negativ.svg" width="120" alt=""><img class="mm" src="signet.svg" alt=""></div><figcaption>Dunkelbraun</figcaption></figure>
+    <figure class="gold"><div class="klein"><img src="logo-negativ.svg" width="120" alt=""><img class="mm" src="signet-negativ.svg" alt=""></div><figcaption>Weizengold</figcaption></figure>
+  </div>
+</main>
+</body>
+</html>

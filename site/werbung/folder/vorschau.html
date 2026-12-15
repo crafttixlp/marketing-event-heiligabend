@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z’sammkommen – Folder-Vorschau (Mockup)</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<link rel="stylesheet" href="folder.css">
+<style>
+  html,body{height:100%}
+  body{--u:calc(min(100vw, 100vh*1.6)/470);background:#E9DFCB;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .buehne{position:relative;width:calc(470*var(--u));height:calc(293.75*var(--u));overflow:hidden;background:radial-gradient(ellipse 75% 60% at 50% 38%,#FBF7EE 0%,#F1E8D6 45%,#E0D3BA 100%)}
+  .buehne::before{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(74*var(--u));background:linear-gradient(#d3c3a5,#c9b795)}
+  .buehne::after{content:"";position:absolute;left:0;right:0;bottom:calc(74*var(--u));height:calc(10*var(--u));background:linear-gradient(rgba(46,33,24,0),rgba(46,33,24,.13))}
+  .szene{position:absolute;inset:0;z-index:2;perspective:calc(900*var(--u));perspective-origin:50% 42%}
+  .obj{position:absolute;transform-style:preserve-3d}
+  .obj .panel{position:absolute;top:0;backface-visibility:hidden}
+  .obj .panel::after{content:"";position:absolute;inset:0;pointer-events:none}
+  /* offener Folder: Innenseite, Zickzack */
+  .offen{left:calc(52*var(--u));top:calc(36*var(--u));width:calc(297*var(--u));height:calc(210*var(--u));transform:rotateX(2deg) rotateY(9deg)}
+  .offen .mitte{left:calc(100*var(--u))}
+  .offen .links{left:0;transform-origin:100% 50%;transform:rotateY(24deg)}
+  .offen .rechts{left:calc(200*var(--u));transform-origin:0 50%;transform:rotateY(-27deg)}
+  .offen .links::after{background:linear-gradient(90deg,rgba(46,33,24,.02),rgba(46,33,24,.16))}
+  .offen .mitte::after{background:linear-gradient(90deg,rgba(46,33,24,.12),rgba(46,33,24,0) 22%,rgba(46,33,24,0) 80%,rgba(46,33,24,.1))}
+  .offen .rechts::after{background:linear-gradient(90deg,rgba(255,255,255,.1),rgba(255,255,255,0) 60%)}
+  .schatten{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(46,33,24,.42),rgba(46,33,24,0));filter:blur(calc(.6*var(--u)))}
+  /* geschlossener Folder: Titel vorne */
+  .zu{left:calc(318*var(--u));top:calc(66*var(--u));width:calc(100*var(--u));height:calc(210*var(--u));transform:rotateY(-19deg) rotateX(1deg)}
+  .zu .p-titel{left:0;box-shadow:0 0 0 calc(.15*var(--u)) rgba(46,33,24,.12),calc(-4*var(--u)) calc(3*var(--u)) calc(12*var(--u)) rgba(46,33,24,.28)}
+  .zu .p-titel::after{background:linear-gradient(90deg,rgba(46,33,24,.13),rgba(46,33,24,0) 14%,rgba(255,255,255,.07) 100%)}
+  .zu .kante{position:absolute;left:calc(100*var(--u));top:0;width:calc(2.2*var(--u));height:calc(210*var(--u));background:linear-gradient(90deg,#d8ccb4,#efe6d4);transform-origin:0 50%;transform:rotateY(78deg)}
+  /* Genuss-Pass, abgetrennt */
+  .pass{left:calc(6*var(--u));top:calc(72*var(--u));width:calc(97*var(--u));height:calc(210*var(--u));transform:rotateZ(-6deg) rotateY(16deg) scale(.66);transform-origin:50% 100%}
+  .pass .panel{left:0;box-shadow:0 0 0 calc(.15*var(--u)) rgba(46,33,24,.12),0 calc(3*var(--u)) calc(9*var(--u)) rgba(46,33,24,.3)}
+  .pass .panel::after{background:linear-gradient(100deg,rgba(255,255,255,.1),rgba(46,33,24,.07))}
+  .titelzeile{position:absolute;left:0;right:0;bottom:calc(8*var(--u));text-align:center;font-family:var(--f-text);font-weight:600;font-size:calc(3.4*var(--u));letter-spacing:.2em;text-transform:uppercase;color:#5A4636}
+  @media print{body{--u:calc(297mm/470)}.buehne{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<!-- Mockup des gefalzten Folders: offen (Innenseite), geschlossen (Titelseite) und abgetrennter Genuss-Pass.
+     Reine HTML/CSS-Darstellung aus denselben Bausteinen wie folder.html. Als Bild: folder-vorschau.png -->
+<div class="buehne">
+  <div class="schatten" style="left:calc(40*var(--u));top:calc(234*var(--u));width:calc(330*var(--u));height:calc(26*var(--u))"></div>
+  <div class="schatten" style="left:calc(302*var(--u));top:calc(266*var(--u));width:calc(130*var(--u));height:calc(18*var(--u))"></div>
+  <div class="schatten" style="left:calc(14*var(--u));top:calc(270*var(--u));width:calc(84*var(--u));height:calc(18*var(--u))"></div>
+  <div class="szene">
+    <div class="obj offen">
+<section class="panel p-einladung links">
+  <p class="hand">Herzlich eingeladen</p>
+  <h2>Ein Tisch für die<br>ganze Familie.</h2>
+  <p class="text">Allerheiligen ist die Zeit, in der die Familie zusammenkommt. Wir bringen das Beste aus der Steiermark auf einen Tisch: 20 Schätze von 4 Höfen – zum Kosten, Kennenlernen und Mitnehmen. Kommen Sie vorbei, der Eintritt ist frei.</p>
+  <h3><span>Programm</span></h3>
+  <ol class="programm"><li><time>10:00</time><div><b>Einlass und Begrüßung</b><span>Der Händler stellt die 4 Höfe vor.</span></div></li><li><time>10:30–17:00</time><div><b>Verkostung und Verkauf</b><span>Durchgehend an allen Ständen.</span></div></li><li><time style="color:#8a5a12">11:00</time><div><b>Schau-Flechten</b><span>Der Bäcker flicht live einen Striezel – flechten Sie mit.</span></div></li><li><time style="color:#2F4A2B">13:00</time><div><b>Kernöl-Verkostung</b><span>Woran man echtes Kernöl erkennt.</span></div></li><li><time style="color:#A8322B">15:00</time><div><b>Käse &amp; Most</b><span>Was zusammenpasst.</span></div></li><li><time>16:30</time><div><b>Verlosung</b><span>3 Jausenpakete unter allen vollen Genuss-Pässen.</span></div></li><li><time>17:00</time><div><b>Ende</b><span> </span></div></li></ol>
+  <p class="kostprobe">Zur Begrüßung: Striezel mit Butter.</p>
+</section>
+<section class="panel p-hoefe mitte">
+  <article class="hof hell" style="--hf:#C8922E">
+    <div class="hof-kopf"><img src="../../firmen/backhof-kornblum/logo-negativ.svg" alt="Backhof Kornblum"><p class="stand"><span>Stand</span><b>1</b></p></div>
+    <p class="hof-fotos"><img src="../../firmen/backhof-kornblum/produkte/allerheiligenstriezel/foto.jpg" alt="Allerheiligenstriezel"><img src="../../firmen/backhof-kornblum/produkte/nuss-striezel/foto.jpg" alt="Nuss-Striezel"><img src="../../firmen/backhof-kornblum/produkte/mini-striezel/foto.jpg" alt="Mini-Striezel"><img src="../../firmen/backhof-kornblum/produkte/allerseelenwecken/foto.jpg" alt="Allerseelenwecken"><img src="../../firmen/backhof-kornblum/produkte/kuerbiskernbrot/foto.jpg" alt="Kürbiskernbrot"></p>
+    <ul><li>Allerheiligenstriezel klassisch</li><li>Nuss-Striezel</li><li>Mini-Striezel, 4 Stück</li><li>Allerseelenwecken</li><li>Kürbiskernbrot (Bio)</li></ul>
+  </article>
+  <article class="hof" style="--hf:#2F4A2B">
+    <div class="hof-kopf"><img src="../../firmen/kernhof-sulmtal/logo-negativ.svg" alt="Kernhof Sulmtal"><p class="stand"><span>Stand</span><b>2</b></p></div>
+    <p class="hof-fotos"><img src="../../firmen/kernhof-sulmtal/produkte/kuerbiskernoel/foto.jpg" alt="Kürbiskernöl"><img src="../../firmen/kernhof-sulmtal/produkte/kuerbiskerne/foto.jpg" alt="Kürbiskerne"><img src="../../firmen/kernhof-sulmtal/produkte/kernpesto/foto.jpg" alt="Kürbiskern-Pesto"><img src="../../firmen/kernhof-sulmtal/produkte/kernkrokant/foto.jpg" alt="Kürbiskern-Krokant"><img src="../../firmen/kernhof-sulmtal/produkte/kuerbis-chutney/foto.jpg" alt="Kürbis-Chutney"></p>
+    <ul><li>Steirisches Kürbiskernöl 0,5 l</li><li>Kürbiskerne geröstet &amp; gesalzen</li><li>Kürbiskern-Pesto</li><li>Kürbiskern-Krokant</li><li>Kürbis-Chutney</li></ul>
+  </article>
+  <div class="leiste"><p><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#E6B455" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="12" width="20" height="14" rx="3"/><path d="M24 17 h5 M27 17 v0"/><circle cx="27.500" cy="17" r="0.300"/><path d="M9 17 h10 M9 21 h7"/><path d="M10 8 q-2 -2 0 -4 M16 8 q-2 -2 0 -4"/></g></svg><span><b>Jausenecke</b>Brettl, Suppe, Maroni</span></p><p><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#E6B455" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="8.500" cy="16" rx="6" ry="4" transform="rotate(38 8.500 16)"/><ellipse cx="16" cy="16" rx="6.500" ry="4.300" transform="rotate(-38 16 16)"/><ellipse cx="23.500" cy="16" rx="6" ry="4" transform="rotate(38 23.500 16)"/></g></svg><span><b>Kinderecke</b>Mini-Striezel flechten</span></p></div>
+</section>
+<section class="panel p-hoefe schmal rechts">
+  <article class="hof" style="--hf:#A8322B">
+    <div class="hof-kopf"><img src="../../firmen/obsthof-apfelleiten/logo-negativ.svg" alt="Obsthof Apfelleiten"><p class="stand"><span>Stand</span><b>3</b></p></div>
+    <p class="hof-fotos"><img src="../../firmen/obsthof-apfelleiten/produkte/schilcher-sturm/foto.jpg" alt="Schilcher-Sturm"><img src="../../firmen/obsthof-apfelleiten/produkte/apfelmost/foto.jpg" alt="Apfelmost"><img src="../../firmen/obsthof-apfelleiten/produkte/apfelsaft/foto.jpg" alt="Apfelsaft"><img src="../../firmen/obsthof-apfelleiten/produkte/apfelchips/foto.jpg" alt="Apfelchips"><img src="../../firmen/obsthof-apfelleiten/produkte/apfel-balsamessig/foto.jpg" alt="Apfel-Balsamessig"></p>
+    <ul><li>Schilcher-Sturm</li><li>Steirischer Apfelmost</li><li>Naturtrüber Apfelsaft</li><li>Apfelchips</li><li>Apfel-Balsamessig</li></ul>
+  </article>
+  <article class="hof" style="--hf:#6B4428">
+    <div class="hof-kopf"><img src="../../firmen/almgrund/logo-negativ.svg" alt="Almgrund Hofkäserei &amp; Selcherei"><p class="stand"><span>Stand</span><b>4</b></p></div>
+    <p class="hof-fotos"><img src="../../firmen/almgrund/produkte/bergkaese/foto.jpg" alt="Bergkäse"><img src="../../firmen/almgrund/produkte/steirerkas/foto.jpg" alt="Steirerkas"><img src="../../firmen/almgrund/produkte/bauernspeck/foto.jpg" alt="Bauernspeck"><img src="../../firmen/almgrund/produkte/hirschsalami/foto.jpg" alt="Hirschsalami"><img src="../../firmen/almgrund/produkte/wildpastete/foto.jpg" alt="Wildpastete"></p>
+    <ul><li>Bergkäse</li><li>Steirerkas</li><li>Hausgeselchter Bauernspeck</li><li>Hirschsalami</li><li>Wildpastete</li></ul>
+  </article>
+  <div class="leiste"><p class="breit"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#E6B455" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10 h5 l2 -3 h8 l2 3 h5 a2 2 0 0 1 2 2 v12 a2 2 0 0 1 -2 2 h-22 a2 2 0 0 1 -2 -2 v-12 a2 2 0 0 1 2 -2 Z"/><circle cx="16" cy="18" r="5"/></g></svg><span><b>Fotopunkt bei der Tafel</b><em>#zsammkommen</em></span></p></div>
+</section>
+    </div>
+    <div class="obj zu">
+<section class="panel p-titel">
+  <div class="t-logo"><img src="../../assets/brand/logo.svg" alt="Z’sammkommen"></div>
+  <p class="t-slogan">4 Höfe. 20 Schätze. 1 Tisch.</p>
+  <div class="t-bild"><img src="../../fotos/tafel-hoch.jpg" alt="Lange gedeckte Tafel mit den Produkten der vier Höfe und vier Tischläufern in den Hoffarben"></div>
+  <div class="t-fuss">
+    <p class="t-datum">Samstag, 23. Oktober 2027</p>
+    <p class="t-ort"><span>10–17 Uhr</span><span>Seifenfabrik Graz</span></p>
+  </div>
+</section>
+      <i class="kante"></i>
+    </div>
+    <div class="obj pass">
+<section class="panel p-pass schmal">
+  <header class="pass-kopf">
+    <img class="pass-signet" src="../../assets/brand/signet.svg" alt="">
+    <p class="pass-vor">Z’sammkommen · 23. Oktober 2027</p>
+    <h2>Genuss-Pass</h2>
+    <p class="pass-claim">Kosten. Stempeln. Gewinnen.</p>
+  </header>
+  <ol class="stempelfelder"><li style="--hf:#C8922E"><div class="stempel"><img src="../../firmen/backhof-kornblum/signet.svg" alt=""><b>1</b></div><span>Backhof</span></li><li style="--hf:#2F4A2B"><div class="stempel"><img src="../../firmen/kernhof-sulmtal/signet.svg" alt=""><b>2</b></div><span>Kernhof</span></li><li style="--hf:#A8322B"><div class="stempel"><img src="../../firmen/obsthof-apfelleiten/signet.svg" alt=""><b>3</b></div><span>Obsthof</span></li><li style="--hf:#6B4428"><div class="stempel"><img src="../../firmen/almgrund/signet.svg" alt=""><b>4</b></div><span>Almgrund</span></li></ol>
+  <div class="pass-regel">
+    <p><b>Sammeln:</b> bei jedem Hof kosten – 4 Stempel holen.</p>
+    <p><b>Abgeben:</b> vollen Pass bei der Kassa einwerfen.</p>
+    <p><b>Gewinnen:</b> 1 von 3 Jausenpaketen · Verlosung 16:30 Uhr.</p>
+  </div>
+  <div class="pass-form">
+    <p class="zeile"><span>Name</span><i></i></p>
+    <p class="zeile"><span>E-Mail</span><i></i></p>
+    <p class="haken"><i></i><span>Ja, ich möchte den Newsletter.</span></p>
+    <p class="dsgvo">Datenschutz: Wir verwenden Ihre Daten nur für die Verlosung und, wenn angekreuzt, für den Newsletter. Keine Weitergabe an Dritte. Widerruf jederzeit möglich.</p>
+  </div>
+</section>
+    </div>
+  </div>
+  <p class="titelzeile">Einladungs-Folder DIN lang · Wickelfalz · mit abtrennbarem Genuss-Pass</p>
+</div>
+</body>
+</html>

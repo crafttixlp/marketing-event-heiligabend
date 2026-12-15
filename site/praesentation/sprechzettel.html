@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z’sammkommen – Sprechzettel zur Präsentation</title>
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/brand.css">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#d9d2c4;font-family:var(--f-text);color:var(--braun);font-size:10.5pt;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.blatt{width:210mm;min-height:297mm;margin:16px auto;background:#fff;padding:13mm 15mm 12mm;box-shadow:0 6px 30px rgba(46,33,24,.3)}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:10mm;border-bottom:1.2mm solid var(--braun);padding-bottom:4mm}
+header img{height:17mm;display:block}
+h1{font-family:var(--f-display);font-weight:700;font-size:21pt;line-height:1.05;margin:0}
+.unter{font-family:var(--f-hand);font-weight:600;font-size:15pt;color:var(--holzbraun);margin:1mm 0 0}
+.info{display:flex;flex-wrap:wrap;gap:2mm 6mm;margin:4mm 0 3mm;font-size:10pt}
+.info b{font-family:var(--f-display)}
+.pille{display:inline-block;border-radius:10mm;padding:.4mm 3mm .6mm;font-weight:700;color:#fff;font-size:9.5pt;white-space:nowrap}
+.T{background:var(--kernoelgruen)}.G{background:var(--apfelrot)}.B{background:var(--braun)}
+table{width:100%;border-collapse:collapse}
+th{font-size:8pt;letter-spacing:.08em;text-transform:uppercase;text-align:left;color:var(--braun-weich);padding:1.5mm 2mm;border-bottom:.4mm solid var(--braun)}
+td{vertical-align:top;padding:2.2mm 2mm;border-bottom:.25mm solid #d8c6a4}
+tr{break-inside:avoid;page-break-inside:avoid}
+td.nr{font-family:var(--f-display);font-weight:700;font-size:17pt;line-height:1;width:10mm;color:var(--holzbraun)}
+td.fo{width:39mm}
+td.fo b{font-family:var(--f-display);font-size:11pt;line-height:1.15;display:block;margin-bottom:1.5mm}
+td.fo .zeit{display:block;margin-top:1.5mm;font-size:9.5pt;color:var(--braun-weich)}
+td ul{margin:0;padding:0 0 0 4mm}
+td li{margin:0 0 .6mm}
+td.tipp{width:38mm;font-family:var(--f-hand);font-weight:600;font-size:12.5pt;line-height:1.05;color:var(--holzbraun)}
+.fuss{margin-top:4mm;display:flex;gap:6mm;font-size:9.5pt}
+.fuss div{flex:1;background:var(--creme);border-radius:2mm;padding:2.5mm 3.5mm}
+.fuss b{font-family:var(--f-display);display:block;margin-bottom:.5mm}
+@page{size:A4 portrait;margin:12mm 15mm}
+@media print{body{background:none}.blatt{margin:0;box-shadow:none;min-height:0;width:auto;padding:0}}
+</style>
+</head>
+<body>
+<main class="blatt">
+  <header>
+    <div><h1>Sprechzettel zur Präsentation</h1><p class="unter">Wir überzeugen den Chef von unserer Veranstaltungsidee</p></div>
+    <img src="../assets/brand/logo.svg" alt="Z’sammkommen – 4 Höfe. 20 Schätze. 1 Tisch.">
+  </header>
+  <p class="info"><span><b>Dauer:</b> ca. 8 Minuten, 12 Folien</span><span><b>Es sprechen abwechselnd:</b> <span class="pille T">Tobias Konrad</span> <span class="pille G">Gabriel Kainbacher</span></span><span><b>Bedienung:</b> Pfeiltaste oder Leertaste = weiter · F = Vollbild · Ü = Übersicht</span></p>
+  <table>
+    <thead><tr><th>Nr.</th><th>Folie · wer · Zeit</th><th>Stichworte</th><th>Tipp</th></tr></thead>
+    <tbody>
+      <tr><td class="nr">1</td><td class="fo"><b>Titel</b><span class="pille T">Tobias</span><span class="zeit">ca. 0:30 min</span></td><td><ul><li>Begrüßung: „Wir sind Tobias und Gabriel und haben einen Vorschlag für Allerheiligen.“</li><li>Name nennen: Z’sammkommen – 4 Höfe. 20 Schätze. 1 Tisch.</li><li>Ziel des Vortrags: Ihr Ja zur Veranstaltung</li></ul></td><td class="tipp">Slogan langsam sprechen, Blick zum Chef.</td></tr>
+      <tr><td class="nr">2</td><td class="fo"><b>Die Idee in einem Satz</b><span class="pille G">Gabriel</span><span class="zeit">ca. 0:40 min</span></td><td><ul><li>Genuss-Messe: Samstag, 23. Oktober 2027, 10–17 Uhr, Seifenfabrik Graz</li><li>4 steirische Höfe, 20 Produkte, eine gedeckte Tafel</li><li>Verkosten – Kennenlernen – Mitnehmen oder vorbestellen</li></ul></td><td class="tipp">Auf das Bild der Tafel zeigen.</td></tr>
+      <tr><td class="nr">3</td><td class="fo"><b>Warum Allerheiligen?</b><span class="pille T">Tobias</span><span class="zeit">ca. 0:45 min</span></td><td><ul><li>Anlass: Familienbesuch, Jause nach dem Friedhofsgang – ruhiger Ton, keine Party</li><li>Zielgruppe: Familien und Genießer 30–65 aus Graz und Umgebung, dazu Wiederverkäufer</li><li>Botschaft: regional, frisch, direkt vom Produzenten</li></ul></td><td class="tipp"></td></tr>
+      <tr><td class="nr">4</td><td class="fo"><b>Die 4 Höfe und 20 Schätze</b><span class="pille G">Gabriel</span><span class="zeit">ca. 0:45 min</span></td><td><ul><li>Backhof Kornblum – Allerheiligenstriezel</li><li>Kernhof Sulmtal – Kürbiskernöl · Obsthof Apfelleiten – Schilcher-Sturm</li><li>Almgrund – Bergkäse; je Hof 5 Produkte, eigene Farbe, eigenes Logo</li></ul></td><td class="tipp">Höfe sind erfunden, aber realistisch.</td></tr>
+      <tr><td class="nr">5</td><td class="fo"><b>Was der Betrieb davon hat</b><span class="pille T">Tobias</span><span class="zeit">ca. 0:40 min</span></td><td><ul><li>Messbare Ziele: 400 Besucher, 150 Vorbestellungen, 200 neue Anmeldungen</li><li>Nutzen: Umsatz vor Allerheiligen, Image als Partner der Region</li><li>Neue Kunden und Kundendaten für später</li></ul></td><td class="tipp">Die drei Zahlen einzeln betonen.</td></tr>
+      <tr><td class="nr">6</td><td class="fo"><b>Der Tag und der Genuss-Pass</b><span class="pille G">Gabriel</span><span class="zeit">ca. 0:45 min</span></td><td><ul><li>Programm: 11 Uhr Schau-Flechten, 13 Uhr Kernöl, 15 Uhr Käse & Most, 16:30 Verlosung</li><li>Genuss-Pass: 4 Stempel = jeder geht zu allen 4 Ständen</li><li>Voller Pass = Verlosung; Name + E-Mail = Kontakte (Newsletter freiwillig)</li></ul></td><td class="tipp">Folder mit Pass herzeigen, falls ausgedruckt.</td></tr>
+      <tr><td class="nr">7</td><td class="fo"><b>Der Raum</b><span class="pille T">Tobias</span><span class="zeit">ca. 0:45 min</span></td><td><ul><li>Rundgang: Eingang → 4 Stände im Kreis → Kassa beim Ausgang</li><li>In der Mitte „der Tisch“ mit allen 20 Produkten und Fotopunkt</li><li>Aktionsfläche hinten, Jausenecke, Kinderecke</li></ul></td><td class="tipp">Mit der Hand den Weg am Bild nachfahren.</td></tr>
+      <tr><td class="nr">8</td><td class="fo"><b>Der Warenaufbau</b><span class="pille G">Gabriel</span><span class="zeit">ca. 0:45 min</span></td><td><ul><li>Pyramide mit 3 Ebenen, je Hof ein Viertel in Hoffarbe</li><li>5 Regeln: Blickfang, Augen-/Griffhöhe, Blockbildung, Massenwirkung, Preisauszeichnung</li><li>Blickfang: Jausenpaket im Holzkorb um € 39,–</li></ul></td><td class="tipp">Fachbegriffe deutlich aussprechen.</td></tr>
+      <tr><td class="nr">9</td><td class="fo"><b>Die Werbung</b><span class="pille T">Tobias</span><span class="zeit">ca. 0:45 min</span></td><td><ul><li>8 günstige Werbemittel – kein Radio, kein TV, keine Inserate</li><li>Plakat nach AIDA: Attention, Interest, Desire, Action</li><li>Zeitplan: Start 25.9., 3 Wochen vorher Plakate und Folder, dann je Woche ein Hof</li></ul></td><td class="tipp">Nur 2–3 Werbemittel nennen, nicht alle 8 vorlesen.</td></tr>
+      <tr><td class="nr">10</td><td class="fo"><b>Die Kosten</b><span class="pille G">Gabriel</span><span class="zeit">ca. 0:40 min</span></td><td><ul><li>Budget 1.000 €: Werbung 440 €, am Tag 375 €, Reserve 185 €</li><li>Größte Posten: Deko 180 €, Social-Media-Werbung 150 €, Folder 120 €</li><li>Höfe zahlen selbst: Saalmiete als Standgebühr, Standbau, Kostproben, Personal</li></ul></td><td class="tipp"></td></tr>
+      <tr><td class="nr">11</td><td class="fo"><b>Was es bringt</b><span class="pille T">Tobias</span><span class="zeit">ca. 0:40 min</span></td><td><ul><li>Beispielrechnung bei 400 Besuchern: rund 2.500 € Einnahmen</li><li>Minus 1.000 € Budget = rund 1.500 € Gewinn</li><li>Langfristig: Zusatzkäufe bei der Abholung, Listung der Bestseller</li></ul></td><td class="tipp">Ehrlich sagen: Es ist eine Beispielrechnung.</td></tr>
+      <tr><td class="nr">12</td><td class="fo"><b>Schluss</b><span class="pille G">Gabriel</span> <span class="pille T">Tobias</span><span class="zeit">ca. 0:20 min</span></td><td><ul><li>Frage an den Chef: „Kommen wir z’samm?“</li><li>Danke – Fragen?</li><li>Auf Wunsch: 3D-Rundgang starten (Button auf der Folie)</li></ul></td><td class="tipp">Gabriel stellt die Frage, Tobias bedankt sich.</td></tr>
+    </tbody>
+  </table>
+  <div class="fuss">
+    <div><b>Vor dem Start</b>index.html öffnen, Taste F für Vollbild. Wer nicht spricht, schaltet die Folien weiter.</div>
+    <div><b>Beim Sprechen</b>Frei sprechen, nicht ablesen. Zum Chef schauen, nicht zur Leinwand. „Wir“ statt „ich“.</div>
+    <div><b>Bei Fragen</b>Kosten: Folie 10 · Gewinn: Folie 11 · Raum: 3D-Rundgang auf Folie 12 starten.</div>
+  </div>
+</main>
+</body>
+</html>

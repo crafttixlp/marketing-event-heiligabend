@@ -1,0 +1,145 @@
+/* Almgrund Hofkäserei & Selcherei – Produktdatenblatt A4 hoch (gemeinsam für alle 5 Produkte).
+   Maße in mm/pt, damit Bildschirm und Druck identisch sind. */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:#DDD2BC;color:var(--braun);
+  font-family:var(--f-text);font-size:9.6pt;line-height:1.42;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;
+}
+strong{font-weight:700}
+
+/* ---------- Navigation (nur Bildschirm) ---------- */
+.db-nav{
+  width:210mm;max-width:100%;margin:6mm auto 4mm;padding:0 1mm;
+  display:flex;align-items:center;justify-content:space-between;gap:4mm;
+  font-size:10.5pt;
+}
+.db-nav a{
+  color:var(--braun);text-decoration:none;font-weight:600;
+  background:var(--papier);border:1px solid #CDBFA3;border-radius:99px;padding:1.6mm 4.2mm;
+}
+.db-nav a:hover,.db-nav a:focus{background:var(--holzbraun);border-color:var(--holzbraun);color:#fff;outline:none}
+.db-nav__pos{color:var(--braun-weich)}
+.db-nav__steps{display:flex;gap:2mm}
+
+/* ---------- Blatt ---------- */
+.blatt{
+  position:relative;width:210mm;height:297mm;margin:0 auto 10mm;overflow:hidden;
+  background:var(--papier);box-shadow:0 2mm 8mm rgba(46,33,24,.22);
+  display:flex;flex-direction:column;
+  padding:0 15mm;
+  border-top:3.2mm solid var(--holzbraun);
+}
+
+/* Kopf */
+.kopf{display:flex;align-items:center;justify-content:space-between;padding:5.5mm 0 4mm;border-bottom:.35mm solid var(--leinen)}
+.kopf__logo{height:25mm;width:auto;display:block}
+.kopf__meta{text-align:right;display:flex;flex-direction:column;gap:1mm}
+.kopf__art{font-size:8.6pt;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#6B4428}
+.kopf__claim{font-family:var(--f-hand);font-size:17pt;line-height:1.05;color:var(--braun)}
+
+/* Held: Name, Text, Preis + Produktbild */
+.held{display:flex;align-items:center;gap:8mm;padding:3mm 0 3.5mm}
+.held__text{flex:1 1 0;min-width:0}
+.held__kicker{margin:0 0 1.5mm;font-size:8.6pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#6B4428}
+h1{
+  margin:0 0 3.5mm;font-family:var(--f-display);font-weight:600;font-size:29pt;line-height:1.04;
+  letter-spacing:-.01em;hyphens:manual;
+}
+h1 em{white-space:nowrap;font-style:italic;font-weight:400;color:#6B4428}
+.held__lead{margin:0 0 5mm;font-size:10.8pt;line-height:1.48;color:var(--braun-weich)}
+.held__preis{display:flex;align-items:center;gap:4mm}
+.preis{
+  display:inline-block;background:var(--braun);color:var(--creme);border-radius:2mm;
+  padding:1.6mm 4.5mm 2mm;font-family:var(--f-display);font-weight:600;font-size:22pt;line-height:1;white-space:nowrap;
+}
+.preis small{font-size:13pt;font-weight:400;color:#E3B23C;margin-right:.6mm}
+.preis__zusatz{font-size:10.5pt;font-weight:600;color:var(--braun)}
+.held__bild{
+  flex:0 0 68mm;width:68mm;height:68mm;margin:0;position:relative;
+  display:flex;align-items:center;justify-content:center;
+}
+.held__bild::before{ /* ruhige Bühne hinter dem Produkt */
+  content:"";position:absolute;inset:3mm;border-radius:50%;
+  background:var(--creme);box-shadow:0 0 0 .35mm var(--leinen), inset 0 0 0 2.2mm var(--papier), inset 0 0 0 2.5mm #E3B23C;
+}
+.held__bild img{position:relative;width:68mm;height:68mm;object-fit:contain;display:block;font-size:8pt;color:var(--braun-weich)}
+
+/* Datenbereich */
+.daten{flex:1 1 auto;display:flex;gap:9mm;padding-top:4.5mm;border-top:.35mm solid var(--leinen);min-height:0}
+.spalte{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
+.spalte .naehrwert{margin-top:0}
+.spalte:last-child h2:nth-of-type(2){margin-top:auto}
+h2{
+  margin:0 0 1.8mm;font-family:var(--f-display);font-weight:600;font-size:13pt;line-height:1.1;
+  display:flex;align-items:baseline;gap:2mm;
+}
+h2::after{content:"";flex:1;height:.5mm;background:#E3B23C;align-self:center;margin-left:1mm}
+h2 span{font-family:var(--f-text);font-size:8.6pt;font-weight:600;color:var(--braun-weich)}
+
+.steckbrief{margin:0;line-height:1.32}
+.steckbrief div{display:flex;gap:3mm;padding:1mm 0;border-bottom:.2mm solid var(--leinen)}
+.steckbrief dt{flex:0 0 24mm;font-weight:700;font-size:8.3pt;letter-spacing:.08em;text-transform:uppercase;color:var(--braun-weich);padding-top:.35mm}
+.steckbrief dd{margin:0;flex:1}
+
+.naehrwert{width:100%;border-collapse:collapse;font-size:9.3pt}
+.naehrwert th{text-align:left;font-weight:400}
+.naehrwert td{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.naehrwert th,.naehrwert td{padding:.62mm 2mm;line-height:1.3}
+.naehrwert tr.haupt th,.naehrwert tr.haupt td{font-weight:600}
+.naehrwert tr.sub th{padding-left:6mm;color:var(--braun-weich)}
+.naehrwert tr.sub td{color:var(--braun-weich)}
+.naehrwert tr:nth-child(odd){background:var(--creme)}
+.naehrwert{border-top:.5mm solid var(--braun);border-bottom:.5mm solid var(--braun)}
+
+.zutaten{margin:0 0 3.5mm}
+.zutaten__note{font-size:8.4pt;color:var(--braun-weich)}
+.allergene{
+  margin:0 0 4.5mm;background:#F8ECC9;border-left:1.6mm solid #E3B23C;border-radius:0 1.5mm 1.5mm 0;
+  padding:1.8mm 4mm 2.2mm;
+}
+.allergene__label{display:block;font-size:8.3pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#6B4428;margin-bottom:.4mm}
+.allergene p{margin:0;font-size:10.6pt;line-height:1.3}
+
+.siegel{display:flex;gap:7mm;align-items:center;justify-content:center;margin:auto 0;padding:3mm 0 0}
+.siegel__hinweis{font-family:var(--f-hand);font-size:19pt;line-height:1.05;color:#6B4428;text-align:center;transform:rotate(-3deg)}
+.siegel img{width:24mm;height:24mm;display:block;object-fit:contain;font-size:7pt;line-height:1.2;color:var(--braun-weich)}
+
+.tipp{
+  margin:4.5mm 0 0;display:flex;align-items:center;justify-content:center;gap:4mm;
+  border-top:.35mm dashed #CDB27A;border-bottom:.35mm dashed #CDB27A;padding:1.6mm 0 1.9mm;
+}
+.tipp__label{font-size:8.3pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#6B4428}
+.tipp__text{font-family:var(--f-hand);font-size:15pt;line-height:1.05;color:var(--braun)}
+
+/* Handel + Messe */
+.handel{display:flex;gap:5mm;margin-top:4.5mm}
+.handel__box{flex:1 1 0;border-radius:2mm;padding:3mm 4.5mm 3.4mm;background:var(--leinen)}
+.handel__box--messe{flex:1.45 1 0;background:var(--holzbraun);color:var(--creme)}
+.handel__box--messe h3{color:#E3B23C}
+.handel h3{margin:0 0 .8mm;font-size:8.3pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.handel p{margin:0;font-size:9.6pt;line-height:1.38}
+.handel__box--messe p strong{font-family:var(--f-display);font-weight:600;font-size:11pt;line-height:1.25;display:inline-block;margin-bottom:.6mm}
+
+/* Fuß */
+.fuss{display:flex;align-items:center;justify-content:space-between;gap:8mm;padding:3.5mm 0 6mm;margin-top:4.5mm;border-top:.35mm solid var(--leinen)}
+.fuss__hersteller{margin:0;font-size:8.2pt;line-height:1.45;color:var(--braun-weich)}
+.fuss__hersteller strong{color:var(--braun)}
+.fuss__klein{font-size:7.2pt;opacity:.85}
+.fuss__event{height:14mm;width:auto;display:block;flex:none}
+
+/* ---------- Druck: genau eine A4-Seite ---------- */
+@page{size:A4;margin:0}
+@media print{
+  html,body{width:210mm;height:297mm;background:#fff}
+  .db-nav{display:none}
+  .blatt{margin:0;box-shadow:none;page-break-after:avoid;break-after:avoid;page-break-inside:avoid;break-inside:avoid}
+}
+
+/* ---------- Fotos (KI-generiert) ---------- */
+.held__bild::before{display:none}
+.held__bild img.foto{object-fit:cover;border-radius:4mm;box-shadow:0 0 0 .35mm var(--leinen),0 1.5mm 4mm rgba(46,33,24,.2)}
+.held__verp{position:absolute;left:-3mm;bottom:-3mm;width:25mm;margin:0;padding:1.2mm 1.2mm .8mm;background:var(--papier);border:.35mm solid var(--leinen);border-radius:2.5mm;box-shadow:0 1mm 3mm rgba(46,33,24,.2);text-align:center}
+.held__verp img{display:block;width:100%;height:auto;object-fit:contain}
+.held__verp figcaption{font-size:6.5pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--braun-weich);line-height:1.2}

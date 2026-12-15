@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Z’sammkommen – Styleguide</title>
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../brand.css">
+<style>
+*{box-sizing:border-box}
+html{background:var(--leinen)}
+body{margin:0;font-family:var(--f-text);color:var(--braun);font-size:15px;line-height:1.5}
+.blatt{width:210mm;max-width:100%;min-height:297mm;margin:24px auto;background:var(--creme);padding:16mm 16mm 14mm;box-shadow:0 2px 18px rgba(46,33,24,.18)}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--braun);padding-bottom:10px;margin-bottom:8mm}
+header h1{font-family:var(--f-display);font-weight:800;font-size:30px;line-height:1;margin:0;letter-spacing:-.01em}
+header p{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--braun-weich);text-align:right}
+h2{font-family:var(--f-display);font-weight:700;font-size:19px;margin:9mm 0 4mm;display:flex;align-items:baseline;gap:10px}
+h2 span{font-family:var(--f-text);font-weight:600;font-size:11px;letter-spacing:.16em;color:var(--weizengold)}
+h2::after{content:"";flex:1;border-bottom:1px solid rgba(46,33,24,.25);transform:translateY(-4px)}
+section:first-of-type h2{margin-top:0}
+.kl{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--braun-weich);margin:6px 0 0}
+.logos{display:grid;grid-template-columns:1.25fr 1fr;gap:5mm}
+.feld{border-radius:6px;display:flex;align-items:center;justify-content:center;padding:9mm 8mm}
+.feld img{width:100%;max-width:330px;display:block}
+.hell{background:var(--papier);border:1px solid rgba(46,33,24,.12)}
+.dunkel{background:var(--braun)}
+.dunkel + .kl,.k-dunkel{color:var(--braun-weich)}
+.reihe3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm;margin-top:5mm}
+.reihe3 .feld{padding:6mm;height:38mm}
+.reihe3 .feld img{max-width:170px}
+.reihe3 .sig img{width:26mm}
+.muster{background:var(--papier) url(muster.svg);background-size:34mm;border:1px solid rgba(46,33,24,.12)}
+.farben{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm}
+.f{border-radius:6px;overflow:hidden;background:var(--papier);border:1px solid rgba(46,33,24,.12)}
+.f i{display:block;height:19mm}
+.f div{padding:6px 9px 8px;font-size:12px;line-height:1.35}
+.f b{display:block;font-family:var(--f-display);font-size:14px}
+.f code{font-family:var(--f-text);font-weight:600;letter-spacing:.06em}
+.grund{margin-top:4mm}
+.grund .f i{height:10mm;border-bottom:1px solid rgba(46,33,24,.12)}
+.schrift{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm}
+.s{background:var(--papier);border:1px solid rgba(46,33,24,.12);border-radius:6px;padding:10px 12px 12px}
+.s .gross{font-size:34px;line-height:1.05;margin:4px 0 6px}
+.s p{margin:0;font-size:12px;color:var(--braun-weich)}
+.regeln{display:grid;grid-template-columns:1fr 1fr;gap:4mm 6mm}
+.r{display:flex;gap:10px;align-items:flex-start;font-size:13px}
+.r b{font-family:var(--f-display);font-size:14px;display:block}
+.nr{flex:none;width:26px;height:26px;border-radius:50%;color:var(--creme);font-family:var(--f-display);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.schutz{position:relative;padding:7mm}
+.schutz::before{content:"";position:absolute;inset:0;border:1px dashed var(--apfelrot);border-radius:4px}
+.donts{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:5mm}
+.d{text-align:center;font-size:11.5px;color:var(--braun-weich)}
+.d .feld{height:24mm;padding:4mm;position:relative;overflow:hidden;margin-bottom:5px}
+.d .feld img{max-width:120px}
+.d .feld::after{content:"";position:absolute;left:8%;right:8%;top:50%;border-top:2.5px solid var(--apfelrot);transform:rotate(-14deg)}
+footer{margin-top:8mm;padding-top:8px;border-top:1px solid rgba(46,33,24,.25);font-size:11px;color:var(--braun-weich);display:flex;justify-content:space-between}
+@media print{html{background:none}.blatt{margin:0;box-shadow:none;width:auto}@page{size:A4;margin:0}}
+@media (max-width:700px){.blatt{padding:8mm}.logos,.reihe3,.schrift,.regeln{grid-template-columns:1fr}.farben,.donts{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main class="blatt">
+<header>
+  <h1>Erscheinungsbild</h1>
+  <p>Z’sammkommen · Styleguide<br>Genuss-Messe · 23. Oktober 2027</p>
+</header>
+
+<section>
+<h2><span>01</span>Logo</h2>
+<div class="logos">
+  <div><div class="feld hell"><div class="schutz"><img src="logo.svg" alt="Logo Z’sammkommen, farbig"></div></div><p class="kl">Hauptlogo · logo.svg · auf Creme / Papier</p></div>
+  <div><div class="feld dunkel" style="height:100%;max-height:calc(100% - 24px)"><img src="logo-negativ.svg" alt="Logo Z’sammkommen, negativ"></div><p class="kl">Negativ · logo-negativ.svg · auf Dunkel</p></div>
+</div>
+<div class="reihe3">
+  <div><div class="feld hell"><img src="logo-einfarbig.svg" alt="Logo einfarbig"></div><p class="kl">Einfarbig · Stempel, Kopie, Gravur</p></div>
+  <div><div class="feld hell sig"><img src="signet.svg" alt="Signet"></div><p class="kl">Signet · Favicon, Namensschild</p></div>
+  <div><div class="feld muster"></div><p class="kl">Muster · muster.svg · kachelbar</p></div>
+</div>
+<p style="margin:4mm 0 0;font-size:13px">Das Signet zeigt den <b>einen Tisch</b> von oben – in der Mitte der gedeckte Teller, rundherum nehmen die <b>vier Höfe</b> Platz, jeder in seiner Farbe.</p>
+</section>
+
+<section>
+<h2><span>02</span>Farben</h2>
+<div class="farben">
+  <div class="f"><i style="background:var(--weizengold)"></i><div><b>Weizengold</b><code>#C8922E</code><br>Backhof Kornblum</div></div>
+  <div class="f"><i style="background:var(--kernoelgruen)"></i><div><b>Kernölgrün</b><code>#2F4A2B</code><br>Kernhof Sulmtal</div></div>
+  <div class="f"><i style="background:var(--apfelrot)"></i><div><b>Apfelrot</b><code>#A8322B</code><br>Obsthof Apfelleiten</div></div>
+  <div class="f"><i style="background:var(--holzbraun)"></i><div><b>Holzbraun</b><code>#6B4428</code><br>Almgrund Hofkäserei &amp; Selcherei</div></div>
+</div>
+<div class="farben grund">
+  <div class="f"><i style="background:var(--creme)"></i><div><b>Creme</b><code>#F6EFE2</code> · Grundfläche</div></div>
+  <div class="f"><i style="background:var(--papier)"></i><div><b>Papier</b><code>#FBF7EE</code> · Karten, Felder</div></div>
+  <div class="f"><i style="background:var(--leinen)"></i><div><b>Leinen</b><code>#E9DFCB</code> · Flächen, Linien</div></div>
+  <div class="f"><i style="background:var(--braun)"></i><div><b>Dunkelbraun</b><code>#2E2118</code> · Text, Logo</div></div>
+</div>
+</section>
+
+<section>
+<h2><span>03</span>Schriften</h2>
+<div class="schrift">
+  <div class="s"><p class="kl" style="margin:0">Fraunces · Display</p><div class="gross" style="font-family:var(--f-display);font-weight:800">Striezel <i style="font-weight:600">&amp; Sturm</i></div><p>Namen, Überschriften, Preise. Fett aufrecht, kursiv als Gegenstimme.</p></div>
+  <div class="s"><p class="kl" style="margin:0">Caveat · Akzent</p><div class="gross" style="font-family:var(--f-hand);font-weight:600;color:var(--apfelrot);font-size:38px">frisch vom Hof!</div><p>Nur für kurze Zurufe und Notizen – nie für Fließtext.</p></div>
+  <div class="s"><p class="kl" style="margin:0">Source Sans 3 · Text</p><div class="gross" style="font-size:17px;line-height:1.35;font-weight:400">Samstag, 23. Oktober 2027, 10–17 Uhr, Seifenfabrik Graz.</div><p style="letter-spacing:.14em;font-weight:600">VERSAL GESPERRT FÜR INFOZEILEN</p></div>
+</div>
+</section>
+
+<section>
+<h2><span>04</span>Anwendung</h2>
+<div class="regeln">
+  <div class="r"><span class="nr" style="background:var(--weizengold)">1</span><div><b>Schutzraum</b>Rund ums Logo bleibt mindestens die Breite eines Platz-Bogens aus dem Signet frei (gestrichelte Linie oben).</div></div>
+  <div class="r"><span class="nr" style="background:var(--kernoelgruen)">2</span><div><b>Mindestgröße</b>Mit Slogan ab 45 mm bzw. 220 px Breite. Darunter (bis 20 mm) das Signet allein verwenden.</div></div>
+  <div class="r"><span class="nr" style="background:var(--apfelrot)">3</span><div><b>Untergrund</b>Farbig auf Creme, Papier, Leinen. Auf Dunkel und auf Fotos die Negativ-Variante, bei einem Druckton die einfarbige.</div></div>
+  <div class="r"><span class="nr" style="background:var(--holzbraun)">4</span><div><b>Hoffarben</b>Jede Farbe gehört einem Hof. Die vier treten gemeinsam oder als Leitfarbe des jeweiligen Hofs auf, nie beliebig gemischt.</div></div>
+</div>
+<div class="donts">
+  <div class="d"><div class="feld hell"><img src="logo.svg" alt="" style="transform:scale(1.25,.7)"></div>Nicht verzerren</div>
+  <div class="d"><div class="feld hell"><img src="logo.svg" alt="" style="transform:rotate(-12deg)"></div>Nicht drehen</div>
+  <div class="d"><div class="feld" style="background:var(--apfelrot)"><img src="logo.svg" alt=""></div>Nicht farbig auf Farbe</div>
+  <div class="d"><div class="feld hell"><img src="logo.svg" alt="" style="width:34px"></div>Nicht zu klein</div>
+</div>
+</section>
+
+<footer><span>Z’sammkommen – 4 Höfe. 20 Schätze. 1 Tisch.</span><span>Schulprojekt · fiktive Marken</span></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* Z'sammkommen – Social-Media-Serie, Foto-Fassung. Gemeinsame Stile. */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#2E2118}
+.post{position:relative;width:1080px;height:1080px;overflow:hidden;background:var(--braun);color:var(--creme);font-family:var(--f-text)}
+.story{height:1920px}
+.foto{position:absolute;left:0;top:0;width:1080px;height:930px;object-fit:cover;display:block}
+.abs{position:absolute}
+.verlauf{position:absolute;left:0;right:0}
+.band{position:absolute;left:0;right:0;bottom:0;height:150px;background:var(--braun);display:flex;align-items:center;justify-content:space-between;padding:8px 58px 0}
+.band::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,var(--weizengold) 0 25%,#4E7A47 25% 50%,#C4463E 50% 75%,#9A6A45 75%)}
+.band img{height:98px;width:auto;display:block}
+.band .r{text-align:right;line-height:1.15}
+.band .r b{display:block;font-family:var(--f-display);font-weight:600;font-size:36px;color:#E9BC63;letter-spacing:-.005em}
+.band .r span{display:block;font-weight:600;font-size:24px;color:var(--creme);margin-top:6px}
+.band.hell{background:var(--creme)}
+.band.hell::before{background:linear-gradient(90deg,var(--weizengold) 0 25%,var(--kernoelgruen) 25% 50%,var(--apfelrot) 50% 75%,var(--holzbraun) 75%)}
+.band.hell .r b{color:var(--braun)}.band.hell .r span{color:var(--braun-weich)}
+.pille{display:inline-block;font-weight:700;font-size:21px;letter-spacing:.16em;text-transform:uppercase;border-radius:40px;padding:9px 22px 8px;line-height:1.1;background:var(--braun);color:var(--creme)}
+.h{font-family:var(--f-display);font-weight:600;line-height:1.06;letter-spacing:-.012em;margin:0}
+.h em{font-style:normal;color:#EDC06A}
+.hand{font-family:var(--f-hand);font-weight:600;line-height:1.05;margin:0}
+.ts{text-shadow:0 2px 18px rgba(24,15,8,.75),0 1px 3px rgba(24,15,8,.55)}
+.teller{position:absolute;border-radius:50%;filter:drop-shadow(0 8px 22px rgba(24,15,8,.38))}
+.teller svg{position:absolute;inset:0;width:100%;height:100%}
+.teller .in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--braun)}

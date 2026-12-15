@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almgrund Hofkäserei &amp; Selcherei – Logo-Vorschau</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papier);color:var(--braun);font-family:var(--f-text);line-height:1.45}
+  main{max-width:1080px;margin:0 auto;padding:40px 24px 56px}
+  h1{font-family:var(--f-display);font-weight:800;font-size:34px;margin:0 0 4px;color:var(--holzbraun)}
+  .sub{font-family:var(--f-hand);font-size:24px;color:var(--braun-weich);margin:0 0 28px}
+  h2{font-family:var(--f-display);font-weight:600;font-size:20px;margin:36px 0 12px}
+  .reihe{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  figure{margin:0;border-radius:10px;padding:28px 20px 14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;min-height:300px}
+  figure img{display:block;width:100%;max-width:250px;margin:auto}
+  figure.klein img{max-width:120px}
+  figcaption{font-size:13px;letter-spacing:.04em;margin-top:14px;opacity:.75}
+  .creme{background:var(--creme);border:1px solid var(--leinen)}
+  .dunkel{background:var(--braun);color:var(--creme)}
+  .holz{background:var(--holzbraun);color:var(--creme)}
+  .groessen{display:flex;align-items:flex-end;gap:36px;flex-wrap:wrap;background:var(--creme);border:1px solid var(--leinen);border-radius:10px;padding:24px}
+  .groessen div{text-align:center;font-size:13px;color:var(--braun-weich)}
+  .groessen img{display:block;margin:0 auto 8px}
+  .farben{display:flex;gap:12px;flex-wrap:wrap}
+  .farben span{display:block;width:150px;padding:44px 10px 10px;border-radius:8px;font-size:13px;border:1px solid var(--leinen)}
+  @media (max-width:760px){.reihe{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Almgrund Hofkäserei &amp; Selcherei</h1>
+  <p class="sub">Logo-Vorschau – Brandstempel in der Raute: der Käselaib geht über der Alm auf.</p>
+
+  <h2>Hauptlogo</h2>
+  <div class="reihe">
+    <figure class="creme"><img src="logo.svg" alt="Almgrund Hauptlogo"><figcaption>logo.svg auf Creme</figcaption></figure>
+    <figure class="dunkel"><img src="logo-negativ.svg" alt="Almgrund Logo negativ"><figcaption>logo-negativ.svg auf Dunkelbraun</figcaption></figure>
+    <figure class="holz"><img src="logo-negativ.svg" alt="Almgrund Logo negativ"><figcaption>logo-negativ.svg auf Holzbraun</figcaption></figure>
+  </div>
+
+  <h2>Signet (Bildzeichen)</h2>
+  <div class="reihe">
+    <figure class="creme klein"><img src="signet.svg" alt="Almgrund Signet"><figcaption>signet.svg auf Creme</figcaption></figure>
+    <figure class="dunkel klein"><img src="signet.svg" alt="Almgrund Signet"><figcaption>signet.svg auf Dunkelbraun</figcaption></figure>
+    <figure class="holz klein"><img src="signet.svg" alt="Almgrund Signet"><figcaption>signet.svg auf Holzbraun (Innenlinie trägt die Form)</figcaption></figure>
+  </div>
+
+  <h2>Größentest</h2>
+  <div class="groessen">
+    <div><img src="logo.svg" alt="" style="width:240px">240 px</div>
+    <div><img src="logo.svg" alt="" style="width:120px">120 px</div>
+    <div><img src="signet.svg" alt="" style="width:20mm">Signet 20 mm</div>
+    <div><img src="signet.svg" alt="" style="width:12mm">12 mm</div>
+  </div>
+
+  <h2>Farben</h2>
+  <div class="farben">
+    <span style="background:#6B4428;color:#F6EFE2">Holzbraun #6B4428</span>
+    <span style="background:#2E2118;color:#F6EFE2">Dunkelbraun #2E2118</span>
+    <span style="background:#F6EFE2">Creme #F6EFE2</span>
+    <span style="background:#E3B23C">Käsegelb #E3B23C</span>
+  </div>
+</main>
+</body>
+</html>
