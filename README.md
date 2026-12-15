@@ -16,7 +16,7 @@ Die Seite läuft komplett lokal im Browser, ohne Internet und ohne Server. Schri
 | Ordner | Inhalt |
 |---|---|
 | `site/index.html` | Abgabe-Startseite mit Bewertungsliste und Übersicht aller Dateien |
-| `site/firmen/` | Die 4 Höfe (Backhof Kornblum, Kernhof Sulmtal, Obsthof Apfelleiten, Almgrund): Logo, Website, Etiketten, Verpackungen, Produktdatenblätter, Regal, Regalstopper, Fotos |
+| `site/firmen/` | Die 4 Höfe (Backhof Kornblum, Kernhof Sulmtal, Obsthof Apfelleiten, Almgrund Hofkäserei & Selcherei): Logo, Website, Etiketten, Verpackungen, Produktdatenblätter, Regal, Regalstopper, Fotos |
 | `site/event/` | Event-Seite mit begehbarem 3D-Rundgang, Raumplan und Warenaufbau |
 | `site/werbung/` | Folder und Genuss-Pass, Plakate, Social-Media-Posts, Geschäftsmaterial, Schilder |
 | `site/dokumente/` | Konzept, Ablauf, Werbeplan, Kosten, Pressetext, Einladung für Wiederverkäufer |
