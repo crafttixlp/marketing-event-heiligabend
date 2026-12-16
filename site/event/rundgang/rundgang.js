@@ -38,7 +38,7 @@ var HOEFE = [
 var INFO = {
   eingang: { ober: 'Start des Rundgangs', titel: 'Eingang & Empfang', farbe: C.braun,
     text: 'Vorne in der Mitte kommen die Besucher herein. Am Empfangstisch gibt es den Genuss-Pass und die Willkommens-Kostprobe (Striezel mit Butter). Das große Plakat auf der Staffelei zeigt, was heute los ist.',
-    liste: ['Genuss-Pass: 4 Stempel sammeln – voller Pass nimmt an der Verlosung teil', 'Einlass ab 10:00, Begrüßung durch den Händler', 'Eintritt frei'] },
+    liste: ['Genuss-Pass: 4 Stempel sammeln – voller Pass nimmt an der Verlosung teil', 'Einlass ab 10:00, Begrüßung durch SPAR', 'Eintritt frei'] },
   tafel: { ober: 'Der Blickfang', titel: '„Der Tisch“ – die lange Tafel', farbe: C.braun,
     text: 'Eine 8 Meter lange gedeckte Holztafel mit allen 20 Produkten, von allen Seiten begehbar. Der Warenaufbau ist eine Pyramide in 3 Ebenen, der höchste Punkt ist in der Mitte.',
     liste: ['Oben (Augenhöhe): Leitprodukte Striezel, Kernöl, Sturm, Bergkäse', 'Mitte (Griffhöhe): Schnelldreher, mehrfach', 'Unten: Vorrat in Kisten, Kostproben-Brettl, Deko (max. 1/5)', '4 Zonen – je Hof ein Viertel mit Tischläufer in Hoffarbe', 'Mitte: Allerheiligen-Jausenpaket im Holzkorb um € 39,–'] },
@@ -52,7 +52,7 @@ var INFO = {
     text: 'Ein kleiner Tisch zum Mini-Striezel-Flechten, dazu Snacks. Betreut wird die Kinderecke vom Backhof Kornblum – die Eltern können in Ruhe verkosten.' },
   kassa: { ober: 'Beim Ausgang', titel: 'Kassa & Vorbestellung', farbe: C.braun,
     text: 'Zwei Plätze: Kassa (Verkauf) und Vorbestellung/Newsletter. Hier gibt es das Allerheiligen-Jausenpaket und hier wird der volle Genuss-Pass abgegeben.',
-    liste: ['Jausenpaket im Holzkorb: € 39,– (nur am 23. Oktober)', 'Vorbestellen mit Rabatt – Abholung am 29. und 30. Oktober im Geschäft', 'Anmeldung zu Newsletter und App'] },
+    liste: ['Jausenpaket im Holzkorb: € 39,– (nur am 23. Oktober)', 'Vorbestellen mit Rabatt – Abholung am 29. und 30. Oktober in der SPAR-Filiale', 'Anmeldung zu Newsletter und App'] },
   foto: { ober: 'Bitte lächeln', titel: 'Fotopunkt', farbe: '#2F4A2B',
     text: 'Neben dem Kopf der Tafel steht der Fotorahmen. Besucher fotografieren sich vor dem Warenaufbau und teilen das Bild mit dem Hashtag #zsammkommen.' },
   lager: { ober: 'Hinter den Kulissen', titel: 'Lager, Kühlung & Garderobe', farbe: C.weich,
